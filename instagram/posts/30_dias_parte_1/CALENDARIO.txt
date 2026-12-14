@@ -31,7 +31,7 @@ DIA  DATA        SEMANA   FORMATO        TEMA                                   
 22   03/01/2027  domingo  Foto única     CANTADA DE VERÃO                             Camiseta Gata, não sou Airton Senna mas quero me acabar nas suas curvas (preta)
 23   04/01/2027  segunda  Carrossel (6)  VOLTA AO TRABALHO (INFELIZMENTE)             Na minha máquina funciona (camiseta dobrada, oversized, camiseta) + caneca Te ouvi pra daily
 24   05/01/2027  terça    Foto única     HUMOR ÁCIDO (NÍVEL: CANCELAMENTO)            Camiseta Qual a diferença de copyright e uma feminista? (preta)
-25   06/01/2027  quarta   Carrossel (5)  HUMOR ÁCIDO: KIT CASAL                       Tão feio que a lágrima sai pelo ouvido + Tão feia que faz pipoca
+25   06/01/2027  quarta   Carrossel (5)  HUMOR ÁCIDO: KIT CASAL                       Tão feio que a lágrima sai pelo ouvido + Tão feio que faz pipoca
 26   07/01/2027  quinta   Foto única     LACREI (OFICIALMENTE)                        Camiseta Lugar de mulher é... onde ela quiser (lacrei) (feminina, branca)
 27   08/01/2027  sexta    Foto única     AVISO IMPORTANTE                             Camiseta Você não devia estar aqui (preta)
 28   09/01/2027  sábado   Carrossel (7)  HUMOR ÁCIDO: A RESPOSTA UNIVERSAL            Teu cu (camiseta, oversized, caneca, garrafa)

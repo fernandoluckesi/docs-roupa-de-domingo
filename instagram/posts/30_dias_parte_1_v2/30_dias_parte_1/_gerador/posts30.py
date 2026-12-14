@@ -557,7 +557,7 @@ Pra quem tem humor ácido e coragem de usar no almoço de domingo.
 # ------------------------------------------------------------------ 25
 dict(dia=25, data="2027-01-06", slug="tao-feio-tao-feia-casal", formato="Carrossel",
      chip="HUMOR ÁCIDO: KIT CASAL",
-     produto="Tão feio que a lágrima sai pelo ouvido + Tão feia que faz pipoca",
+     produto="Tão feio que a lágrima sai pelo ouvido + Tão feio que faz pipoca",
      slides=[F("camiseta-tao-feio-que-a-lagrima-sai-pelo-ouvido-m-preta", CAM) | dict(label="ELE"),
              F("camiseta-tao-feia-que-faz-pipoca-f-preta", CAM) | dict(label="ELA"),
              A("camisetas-e-oversized", "tao-feio-que-a-lagrima-sai-pelo-ouvido", "escura"),
@@ -566,7 +566,7 @@ dict(dia=25, data="2027-01-06", slug="tao-feio-tao-feia-casal", formato="Carross
      legenda="""Kit casal pra quem já superou a fase de elogios. 💑
 
 Ele: tão feio que a lágrima sai pelo ouvido pra não passar pelo rosto. 😢
-Ela: tão feia que faz pipoca assustando o milho. 🍿
+Ela: tão feio que faz pipoca assustando o milho. 🍿
 
 Amor de verdade é isso: rir da cara um do outro (literalmente) e continuar junto.
 
