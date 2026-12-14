@@ -285,4 +285,4 @@ Base: Decreto 7.962/2013, art. 2º.
 - [ANPD — Regulamento de comunicação de incidente](https://www.gov.br/anpd/pt-br)
 - [Google — dados estruturados de produto](https://developers.google.com/search/docs/appearance/structured-data/product)
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- Documentação interna: [`LGPD-ROPA.md`](./LGPD-ROPA.md), [`PLANO-RESPOSTA-INCIDENTES.md`](./PLANO-RESPOSTA-INCIDENTES.md), [`MERCADO-PAGO.md`](./MERCADO-PAGO.md)
+- Documentação interna: [`LGPD-ROPA.md`](./LGPD-ROPA.md), [`PLANO-RESPOSTA-INCIDENTES.md`](./PLANO-RESPOSTA-INCIDENTES.md), [`payment/MERCADO-PAGO.md`](./payment/MERCADO-PAGO.md)

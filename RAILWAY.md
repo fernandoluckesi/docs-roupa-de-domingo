@@ -79,7 +79,7 @@ na Printful.
 | `MP_NOTIFICATION_URL` | `https://frontend-roupa-de-domingo-production.up.railway.app/api/payments/webhook` (opcional: o webhook já está cadastrado no painel) |
 | `MP_WEBHOOK_SECRET`   | **Assinatura secreta** do painel → Configuração de webhooks (botão de olho). Valida o header `x-signature` |
 
-Detalhes em [MERCADO-PAGO.md](MERCADO-PAGO.md). Enquanto `MP_ACCESS_TOKEN` estiver vazio, o checkout fica
+Detalhes em [payment/MERCADO-PAGO.md](payment/MERCADO-PAGO.md). Enquanto `MP_ACCESS_TOKEN` estiver vazio, o checkout fica
 simulado: qualquer um aprova o próprio pedido. **Não abra a loja ao público nesse estado.**
 
 ### 3.3 Usuário admin

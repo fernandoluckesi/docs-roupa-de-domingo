@@ -21,7 +21,7 @@
 - [x] 0.2 Criar `docs/PLANO-DE-TAREFAS.md` (este documento)
 - [x] 0.3 Criar `docs/ARQUITETURA.md`
 - [x] 0.4 Criar `docs/MODELO-DE-DADOS.md`
-- [x] 0.5 Criar `docs/MERCADO-PAGO.md` (fluxo de checkout + webhook)
+- [x] 0.5 Criar `docs/MERCADO-PAGO.md` (hoje em `docs/payment/`) (fluxo de checkout + webhook)
 - [x] 0.6 Criar `docs/EASTER-EGGS.md` (catálogo, gatilhos, recompensas)
 - [x] 0.7 Criar `docs/DROPSHIPPING.md` (contrato com a estamparia)
 - [x] 0.8 Criar `docs/COMO-RODAR.md`

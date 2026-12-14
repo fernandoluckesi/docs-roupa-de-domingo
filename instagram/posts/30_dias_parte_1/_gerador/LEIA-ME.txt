@@ -1,0 +1,11 @@
+Gerador do roteiro 30 dias (parte 1)
+- posts30.py: calendário, slides, legendas e roteiro dos vídeos (edite aqui).
+- folded.py <arte.png> <preta|branca> <madeira|concreto|linho> <saida.png> [amostras] [escala]:
+  foto realista (render 3D Blender/Cycles) da camiseta dobrada com a arte original. Requer: pip install bpy.
+  Os renders usados estão em dobradas/.
+- build_posts.py <products> <print-arts> <saida> [dia ...]: gera as pastas dia-XX (PNG 1080x1350 + legenda.txt).
+  Variável FOLD aponta para a pasta das camisetas dobradas (padrão: ./dobradas).
+- build_videos.py <products> <saida> [n ...]: gera os vídeos 1080x1920 e textos-dos-anuncios.txt.
+- calendario.py: gera CALENDARIO.txt.
+Requer Python 3 com pillow, numpy e playwright (chromium) e ffmpeg no PATH.
+<products> = frontend-roupa-de-domingo/public/products ; <print-arts> = docs/catalog/print-arts
