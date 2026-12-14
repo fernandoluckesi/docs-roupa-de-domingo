@@ -1,8 +1,8 @@
 ========================================================================
 DIA 28/30 | 09/01/2027 (sábado) | sugestão de horário: 19h
-FORMATO: Carrossel (7 imagens, postar na ordem) | feed 4:5 (1080x1350)
+FORMATO: Carrossel (6 imagens, postar na ordem) | feed 4:5 (1080x1350)
 TEMA: Humor ácido: a resposta universal
-PRODUTO: Teu cu (camiseta, oversized, caneca, garrafa)
+PRODUTO: Teu cu (camiseta, oversized, caneca)
 ========================================================================
 
 IMAGENS:
@@ -11,8 +11,7 @@ IMAGENS:
   03.png - arte da estampa em tela cheia
   04.png - foto do produto (Camiseta oversized: oversized-teu-cu)
   05.png - foto do produto (Caneca: caneca-teu-cu-branca)
-  06.png - foto do produto (Garrafa: garrafa-teu-cu-queta-azul)
-  07.png - fechamento com CTA
+  06.png - fechamento com CTA
 
 LEGENDA (copiar a partir da linha abaixo):
 ------------------------------------------------------------------------
@@ -25,7 +24,7 @@ Resposta: 👉 Teu cu.
 
 Duas palavras. Zero explicação. Funciona desde a 5ª série e nunca saiu de moda.
 
-👉 Arrasta: camiseta, oversized, caneca e garrafa. Escolhe o formato da sua resposta.
+👉 Arrasta: camiseta, oversized e caneca. Escolhe o formato da sua resposta.
 
 ⚠️ Contém palavrão. Não use na entrevista de emprego (ou use, a gente não manda em você).
 

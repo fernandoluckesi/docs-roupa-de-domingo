@@ -142,12 +142,12 @@ dict(dia=6, data="2026-12-18", slug="guia-amigo-secreto-por-humor", formato="Car
      produto="Guia de presentes por tipo de humor (vários produtos)",
      slides=[CAPA("Guia de amigo secreto<br>por <em>tipo de pessoa</em>",
                   ["camiseta-na-minha-maquina-funciona-m-preta", "caneca-criticar-e-facil-branca",
-                   "garrafa-evite-acidentes-faca-de-proposito-queta-preta", "moletom-gola-careca-hoje-eu-so-existo-cinza"],
+                   "garrafa-evite-acidentes-faca-de-proposito-queta-preta", "moletom-gola-careca-hoje-eu-so-existo-m-cinza"],
                   "Porque meia e sabonete ninguém aguenta mais."),
              F("camiseta-na-minha-maquina-funciona-m-preta", CAM, zoom=1.0) | dict(label="TIROU O DEV"),
              F("caneca-criticar-e-facil-branca", CAN) | dict(label="TIROU O CHEFE"),
              F("garrafa-evite-acidentes-faca-de-proposito-queta-preta", GAR) | dict(label="TIROU O CAÓTICO"),
-             F("moletom-gola-careca-hoje-eu-so-existo-cinza", MGC) | dict(label="TIROU A CANSADA"),
+             F("moletom-gola-careca-hoje-eu-so-existo-m-cinza", MGC) | dict(label="TIROU A CANSADA"),
              F("caneca-te-ouvi-so-nao-escutei-branca", CAN) | dict(label="TIROU O DO ÁUDIO DE 4 MIN"),
              CTA("Presente que fala<br><em>por você.</em>", ["caneca-te-ouvi-so-nao-escutei-branca", "garrafa-evite-acidentes-faca-de-proposito-queta-preta"],
                  "Confira o prazo de entrega para o seu CEP no site. Link na bio.")],
@@ -349,9 +349,9 @@ dict(dia=15, data="2026-12-27", slug="hoje-eu-so-existo-entre-festas", formato="
      slides=[D("hoje-eu-so-existo"),
              F("oversized-hoje-eu-so-existo", OVS),
              A("camisetas-e-oversized", "hoje-eu-so-existo", "clara"),
-             F("moletom-gola-careca-hoje-eu-so-existo-preta", MGC),
+             F("moletom-gola-careca-hoje-eu-so-existo-m-preta", MGC),
              F("camiseta-hoje-eu-so-existo-f-branca", CAM),
-             CTA("Que dia é hoje?<br><em>Ninguém sabe.</em>", ["oversized-hoje-eu-so-existo", "moletom-gola-careca-hoje-eu-so-existo-preta"])],
+             CTA("Que dia é hoje?<br><em>Ninguém sabe.</em>", ["oversized-hoje-eu-so-existo", "moletom-gola-careca-hoje-eu-so-existo-m-preta"])],
      legenda="""Bem-vindo ao limbo entre o Natal e o Ano Novo. 🫠
 
 Que dia é hoje? Ninguém sabe.
@@ -462,7 +462,7 @@ Feliz Ano Novo da Roupa de Domingo! 🍾
 dict(dia=20, data="2027-01-01", slug="acordei-disposto-1-de-janeiro", formato="Foto única",
      chip="1º DE JANEIRO, 14H",
      produto="Moletom gola careca Acordei disposto (cinza)",
-     slides=[F("moletom-gola-careca-acordei-disposto-cinza", MGC)],
+     slides=[F("moletom-gola-careca-acordei-disposto-m-cinza", MGC)],
      legenda="""Feliz 2027! ✨
 
 Acordei disposto.
@@ -672,7 +672,7 @@ dict(dia=30, data="2027-01-11", slug="as-13-melhores-frases-ja-ditas", formato="
      produto="As 13 melhores frases já ditas (camiseta, moletom gola careca, caneca)",
      slides=[F("camiseta-13-melhores-frases-ja-ditas-m-preta", CAM),
              A("camisetas-e-oversized", "13-melhores-frases-ja-ditas", "escura"),
-             F("moletom-gola-careca-13-melhores-frases-ja-ditas-cinza", MGC),
+             F("moletom-gola-careca-13-melhores-frases-ja-ditas-m-cinza", MGC),
              F("caneca-13-melhores-frases-ja-ditas-branca", CAN),
              CTA("13 frases.<br><em>Zero sentido.</em>", ["camiseta-13-melhores-frases-ja-ditas-m-branca", "caneca-13-melhores-frases-ja-ditas-branca"])],
      legenda="""As 13 melhores frases já ditas (contém ironia). 📜
@@ -728,7 +728,7 @@ dict(n=3, slug="para-devs", risco=False,
      titulo="A desculpa oficial da TI", botao="Comprar agora"),
 dict(n=4, slug="preguica-oficial", risco=False,
      gancho="Coleção<br><em>preguiça oficial</em>",
-     cenas=[V("moletom-gola-careca-acordei-disposto-cinza", "Acordei disposto<br>(a voltar a dormir)", "Moletom"),
+     cenas=[V("moletom-gola-careca-acordei-disposto-m-cinza", "Acordei disposto<br>(a voltar a dormir)", "Moletom"),
             V("oversized-hoje-eu-so-existo", "Hoje eu só existo<br>(e olhe lá)", "Oversized"),
             V("caneca-desenhista-da-bandeira-do-japao-branca", "Mais preguiçoso que o desenhista<br>da bandeira do Japão", "Caneca"),
             V("camiseta-mais-inutil-que-feriado-no-domingo-m-branca", "Mais inútil que<br>feriado no domingo", "Camiseta")],

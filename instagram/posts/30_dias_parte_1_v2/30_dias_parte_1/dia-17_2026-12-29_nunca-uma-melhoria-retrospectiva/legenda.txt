@@ -1,8 +1,8 @@
 ========================================================================
 DIA 17/30 | 29/12/2026 (terça) | sugestão de horário: 19h
-FORMATO: Carrossel (6 imagens, postar na ordem) | feed 4:5 (1080x1350)
+FORMATO: Carrossel (5 imagens, postar na ordem) | feed 4:5 (1080x1350)
 TEMA: Retrospectiva 2026
-PRODUTO: Nunca uma melhoria. Sempre uma piora (camiseta, caneca, garrafa)
+PRODUTO: Nunca uma melhoria. Sempre uma piora (camiseta, caneca)
 ========================================================================
 
 IMAGENS:
@@ -10,8 +10,7 @@ IMAGENS:
   02.png - foto do produto (Camiseta: camiseta-nunca-uma-melhoria-m-preta)
   03.png - arte da estampa em tela cheia
   04.png - foto do produto (Caneca: caneca-nunca-uma-melhoria-branca)
-  05.png - foto do produto (Garrafa: garrafa-nunca-uma-melhoria-queta-roxa)
-  06.png - fechamento com CTA
+  05.png - fechamento com CTA
 
 LEGENDA (copiar a partir da linha abaixo):
 ------------------------------------------------------------------------
@@ -22,7 +21,7 @@ Abril: "calma, ainda dá"
 Agosto: "pelo menos tenho saúde"
 Dezembro: nunca uma melhoria. Sempre uma piora.
 
-A gente fez a camiseta, a caneca e a garrafa. Porque se é pra piorar, que seja hidratado e com café. ☕💧
+A gente fez a camiseta e a caneca. Porque se é pra piorar, que seja pelo menos com café. ☕
 
 👉 Arrasta e escolhe o seu formato de resumo do ano.
 

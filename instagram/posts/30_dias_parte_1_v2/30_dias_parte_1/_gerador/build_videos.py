@@ -128,7 +128,7 @@ def radial_bg():
 
 BGIMG = radial_bg()
 
-PRECO = {"camiseta": "R$ 99,90", "oversized": "R$ 99,90", "moletom": "R$ 144,90", "caneca": "R$ 64,90", "garrafa": "R$ 69,90"}
+PRECO = {"camiseta": "R$ 99,90", "oversized": "R$ 99,90", "moletom": "R$ 134,90", "caneca": "R$ 64,90"}
 ESPECIAL = {"camiseta-voto-e-secreto-opiniao-nao": "R$ 89,90", "camiseta-kkkkkkkkk-chorei": "R$ 89,90",
             "camiseta-voce-nao-devia-estar-aqui": "R$ 119,90", "moletom-socialmente-indisponivel": "R$ 219,90",
             "caneca-aceita-que-doi-menos": "R$ 69,90", "moletom-gola-careca": "R$ 134,90"}
@@ -148,8 +148,8 @@ class Scene:
     def __init__(self, c):
         src = Image.open(os.path.join(PROD, c["img"])).convert("RGB")
         kind = c["img"].split("-")[0]
-        self.zoom0 = {"garrafa": 1.25, "caneca": 1.05}.get(kind, 1.0)
-        self.cy, self.base = {"camiseta": (1090, 1650), "oversized": (1050, 1560), "moletom": (1060, 1560)}.get(kind, (1010, 1480))
+        self.zoom0 = {"caneca": 1.05}.get(kind, 1.0)
+        self.cy, self.base = {"camiseta": (1090, 1650), "oversized": (1050, 1560), "moletom": (1120, 1300)}.get(kind, (1010, 1480))
         self.src = src.resize((1700, 1700), Image.LANCZOS)
         a = np.asarray(src)
         corners = np.concatenate([a[:40, :40].reshape(-1, 3), a[:40, -40:].reshape(-1, 3), a[-40:, :40].reshape(-1, 3), a[-40:, -40:].reshape(-1, 3)])
@@ -229,7 +229,7 @@ class Cta:
         self.thumbs = thumbs
         self.btn = pill("COMPRAR AGORA  →", "archivo-900.ttf", 52, INK, LIME + (255,), padx=56, pady=34)
         self.url = text_block("roupadedomingo<em>.com.br</em>", "space-grotesk-700.ttf", 960, 40)
-        self.sub = text_block("Camisetas • Moletons • Canecas • Garrafas", "space-grotesk-500.ttf", 960, 32, color=MUTE)
+        self.sub = text_block("Camisetas • Moletons • Canecas", "space-grotesk-500.ttf", 960, 32, color=MUTE)
 
     def frame(self, t, dur):
         fr = BGIMG.copy()

@@ -6,7 +6,7 @@ PRODUTO: Moletom gola careca Acordei disposto (cinza)
 ========================================================================
 
 IMAGENS:
-  01.png - foto do produto (Moletom gola careca: moletom-gola-careca-acordei-disposto-cinza)
+  01.png - foto do produto (Moletom gola careca: moletom-gola-careca-acordei-disposto-m-cinza)
 
 LEGENDA (copiar a partir da linha abaixo):
 ------------------------------------------------------------------------

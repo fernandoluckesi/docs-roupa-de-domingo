@@ -8,7 +8,7 @@ PRODUTO: As 13 melhores frases já ditas (camiseta, moletom gola careca, caneca)
 IMAGENS:
   01.png - foto do produto (Camiseta: camiseta-13-melhores-frases-ja-ditas-m-preta)
   02.png - arte da estampa em tela cheia
-  03.png - foto do produto (Moletom gola careca: moletom-gola-careca-13-melhores-frases-ja-ditas-cinza)
+  03.png - foto do produto (Moletom gola careca: moletom-gola-careca-13-melhores-frases-ja-ditas-m-cinza)
   04.png - foto do produto (Caneca: caneca-13-melhores-frases-ja-ditas-branca)
   05.png - fechamento com CTA
 

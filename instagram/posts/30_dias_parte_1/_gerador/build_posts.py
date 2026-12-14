@@ -69,7 +69,7 @@ def crop_photo(img, zoom=None, fy=None):
     src = Image.open(os.path.join(PROD, img)).convert("RGB")
     S = src.width
     kind = img.split("-")[0]
-    dz = {"camiseta": (1.0, .5), "oversized": (1.05, .5), "moletom": (1.1, .55),
+    dz = {"camiseta": (1.0, .5), "oversized": (1.05, .5), "moletom": (1.0, .5),
           "caneca": (1.0, .5), "garrafa": (1.22, .5)}[kind]
     zoom = zoom or dz[0]
     fy = fy if fy is not None else dz[1]

@@ -9,7 +9,7 @@ IMAGENS:
   01.png - camiseta dobrada (foto realista) (Camiseta: hoje-eu-so-existo)
   02.png - foto do produto (Camiseta oversized: oversized-hoje-eu-so-existo)
   03.png - arte da estampa em tela cheia
-  04.png - foto do produto (Moletom gola careca: moletom-gola-careca-hoje-eu-so-existo-preta)
+  04.png - foto do produto (Moletom gola careca: moletom-gola-careca-hoje-eu-so-existo-m-preta)
   05.png - foto do produto (Camiseta: camiseta-hoje-eu-so-existo-f-branca)
   06.png - fechamento com CTA
 

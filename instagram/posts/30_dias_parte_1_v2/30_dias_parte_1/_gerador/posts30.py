@@ -9,9 +9,8 @@ Tipos de slide:
   CAPA(titulo, imgs, sub)   capa de carrossel temático (guia, kit...)
 """
 
-CAM, OVS, MOL, MGC, CAN, GAR = (
-    "Camiseta", "Camiseta oversized", "Moletom canguru", "Moletom gola careca", "Caneca", "Garrafa")
-PR = {CAM: "R$ 99,90", OVS: "R$ 99,90", MOL: "R$ 144,90", MGC: "R$ 134,90", CAN: "R$ 64,90", GAR: "R$ 69,90"}
+CAM, OVS, MGC, CAN = ("Camiseta", "Camiseta oversized", "Moletom gola careca", "Caneca")
+PR = {CAM: "R$ 99,90", OVS: "R$ 99,90", MGC: "R$ 134,90", CAN: "R$ 64,90"}
 
 
 def F(img, tag, preco=None, zoom=None, fy=None):
@@ -41,19 +40,19 @@ POSTS = [
 # ------------------------------------------------------------------ 01
 dict(dia=1, data="2026-12-13", slug="desenhista-da-bandeira-do-japao", formato="Carrossel",
      chip="DOMINGO, MODO ECONOMIA",
-     produto="Desenhista da bandeira do Japão (garrafa, camiseta, caneca)",
-     slides=[F("garrafa-desenhista-da-bandeira-do-japao-queta-preta", GAR),
+     produto="Desenhista da bandeira do Japão (moletom, camiseta, caneca)",
+     slides=[F("moletom-gola-careca-desenhista-da-bandeira-do-japao-m-preta", MGC),
              A("moletons", "desenhista-da-bandeira-do-japao", "escura"),
              F("camiseta-desenhista-da-bandeira-do-japao-m-branca", CAM),
              F("caneca-desenhista-da-bandeira-do-japao-branca", CAN),
-             CTA("Esforço mínimo.<br><em>Estilo máximo.</em>", ["garrafa-desenhista-da-bandeira-do-japao-queta-preta", "caneca-desenhista-da-bandeira-do-japao-branca"])],
+             CTA("Esforço mínimo.<br><em>Estilo máximo.</em>", ["moletom-gola-careca-desenhista-da-bandeira-do-japao-m-preta", "caneca-desenhista-da-bandeira-do-japao-branca"])],
      legenda="""Uma bolinha vermelha. Fundo branco. Pronto, entregou. 🇯🇵
 
 O desenhista da bandeira do Japão é o nosso santo padroeiro do domingo: fez o mínimo, virou símbolo nacional e nunca precisou explicar nada pra ninguém.
 
 Hoje a gente honra a memória dele não fazendo absolutamente nada. Com estampa, pra ficar oficial.
 
-👉 Arrasta pro lado: garrafa, camiseta e caneca. Escolher já é esforço demais, a gente sabe.
+👉 Arrasta pro lado: moletom, camiseta e caneca. Escolher já é esforço demais, a gente sabe.
 
 Marca aquele amigo que ainda não respondeu o grupo desde sexta. 👇
 
@@ -142,14 +141,14 @@ dict(dia=6, data="2026-12-18", slug="guia-amigo-secreto-por-humor", formato="Car
      produto="Guia de presentes por tipo de humor (vários produtos)",
      slides=[CAPA("Guia de amigo secreto<br>por <em>tipo de pessoa</em>",
                   ["camiseta-na-minha-maquina-funciona-m-preta", "caneca-criticar-e-facil-branca",
-                   "garrafa-evite-acidentes-faca-de-proposito-queta-preta", "moletom-gola-careca-hoje-eu-so-existo-cinza"],
+                   "oversized-evite-acidentes-faca-de-proposito", "moletom-gola-careca-hoje-eu-so-existo-m-cinza"],
                   "Porque meia e sabonete ninguém aguenta mais."),
              F("camiseta-na-minha-maquina-funciona-m-preta", CAM, zoom=1.0) | dict(label="TIROU O DEV"),
              F("caneca-criticar-e-facil-branca", CAN) | dict(label="TIROU O CHEFE"),
-             F("garrafa-evite-acidentes-faca-de-proposito-queta-preta", GAR) | dict(label="TIROU O CAÓTICO"),
-             F("moletom-gola-careca-hoje-eu-so-existo-cinza", MGC) | dict(label="TIROU A CANSADA"),
+             F("oversized-evite-acidentes-faca-de-proposito", OVS) | dict(label="TIROU O CAÓTICO"),
+             F("moletom-gola-careca-hoje-eu-so-existo-m-cinza", MGC) | dict(label="TIROU A CANSADA"),
              F("caneca-te-ouvi-so-nao-escutei-branca", CAN) | dict(label="TIROU O DO ÁUDIO DE 4 MIN"),
-             CTA("Presente que fala<br><em>por você.</em>", ["caneca-te-ouvi-so-nao-escutei-branca", "garrafa-evite-acidentes-faca-de-proposito-queta-preta"],
+             CTA("Presente que fala<br><em>por você.</em>", ["caneca-te-ouvi-so-nao-escutei-branca", "oversized-evite-acidentes-faca-de-proposito"],
                  "Confira o prazo de entrega para o seu CEP no site. Link na bio.")],
      legenda="""Tirou alguém no amigo secreto e não faz ideia do que dar? 🎁
 
@@ -157,7 +156,7 @@ Montamos um guia científico (zero ciência) por tipo de pessoa:
 
 💻 O dev → Camiseta Na minha máquina funciona
 🧐 O chefe → Caneca Criticar é fácil, quero ver fazer pior
-💥 O caótico → Garrafa Evite acidentes, faça de propósito
+💥 O caótico → Camiseta oversized Evite acidentes, faça de propósito
 😮‍💨 A cansada → Moletom Hoje eu só existo
 🎧 O do áudio de 4 minutos → Caneca Te ouvi. Só não escutei
 
@@ -209,12 +208,11 @@ Marca quem está precisando de um guarda-chuva emocional. 👇
 # ------------------------------------------------------------------ 09
 dict(dia=9, data="2026-12-21", slug="comunista-de-iphone", formato="Carrossel",
      chip="HUMOR POLÍTICO (SEM PARTIDO, COM DEBOCHE)",
-     produto="Comunista de iPhone (camiseta, caneca, garrafa)",
+     produto="Comunista de iPhone (camiseta, caneca)",
      slides=[D("comunista-de-iphone"),
              F("camiseta-comunista-de-iphone-m-preta", CAM),
              A("camisetas-e-oversized", "comunista-de-iphone", "escura"),
              F("caneca-comunista-de-iphone-branca", CAN),
-             F("garrafa-comunista-de-iphone-queta-preta", GAR),
              CTA("Muito grito.<br><em>Pouco resultado.</em>", ["camiseta-comunista-de-iphone-m-branca", "caneca-comunista-de-iphone-branca"])],
      legenda="""Comunista de iPhone é igual tosa de porco: muito grito e pouco resultado. 🐷📱
 
@@ -224,7 +222,7 @@ Story com textão contra o capitalismo? Postado do aparelho de R$ 9 mil.
 
 A gente não escolhe lado, só escolhe a piada. E essa estava ali, dando sopa.
 
-👉 Arrasta: camiseta, caneca e garrafa. Escolha o meio de produção da sua indignação.
+👉 Arrasta: camiseta e caneca. Escolha o meio de produção da sua indignação.
 
 Marca aquele amigo que vai ficar bravo com esse post (pelo iPhone). 👇
 
@@ -252,13 +250,12 @@ Marca o aniversariante de dezembro mais injustiçado que você conhece. 👇
 # ------------------------------------------------------------------ 11
 dict(dia=11, data="2026-12-23", slug="te-ouvi-so-nao-escutei-ceia", formato="Carrossel",
      chip="TREINO PARA A CEIA",
-     produto="Te ouvi. Só não escutei (camiseta, caneca, garrafa)",
+     produto="Te ouvi. Só não escutei (camiseta, caneca)",
      slides=[D("te-ouvi-so-nao-escutei"),
              F("camiseta-te-ouvi-so-nao-escutei-m-preta", CAM),
              A("camisetas-e-oversized", "te-ouvi-so-nao-escutei", "escura"),
              F("caneca-te-ouvi-so-nao-escutei-branca", CAN),
-             F("garrafa-te-ouvi-so-nao-escutei-queta-preta", GAR),
-             CTA("Kit ceia:<br><em>ouvido seletivo.</em>", ["camiseta-te-ouvi-so-nao-escutei-f-preta", "garrafa-te-ouvi-so-nao-escutei-queta-preta"])],
+             CTA("Kit ceia:<br><em>ouvido seletivo.</em>", ["camiseta-te-ouvi-so-nao-escutei-f-preta", "caneca-te-ouvi-so-nao-escutei-preta"])],
      legenda="""Treino oficial para amanhã à noite. 🎄
 
 "E os namoradinhos?"
@@ -267,9 +264,9 @@ dict(dia=11, data="2026-12-23", slug="te-ouvi-so-nao-escutei-ceia", formato="Car
 
 Resposta universal: te ouvi. Só não escutei. 🙂
 
-Nossa frase mais vendida em três formatos, pra você sobreviver à ceia com elegância e zero paciência.
+Nossa frase mais vendida em camiseta e caneca, pra você sobreviver à ceia com elegância e zero paciência.
 
-👉 Arrasta: camiseta, caneca e garrafa.
+👉 Arrasta: camiseta e caneca.
 
 Salva pra mostrar pra família amanhã quando perguntarem do namoro. 📌
 
@@ -349,9 +346,9 @@ dict(dia=15, data="2026-12-27", slug="hoje-eu-so-existo-entre-festas", formato="
      slides=[D("hoje-eu-so-existo"),
              F("oversized-hoje-eu-so-existo", OVS),
              A("camisetas-e-oversized", "hoje-eu-so-existo", "clara"),
-             F("moletom-gola-careca-hoje-eu-so-existo-preta", MGC),
+             F("moletom-gola-careca-hoje-eu-so-existo-m-preta", MGC),
              F("camiseta-hoje-eu-so-existo-f-branca", CAM),
-             CTA("Que dia é hoje?<br><em>Ninguém sabe.</em>", ["oversized-hoje-eu-so-existo", "moletom-gola-careca-hoje-eu-so-existo-preta"])],
+             CTA("Que dia é hoje?<br><em>Ninguém sabe.</em>", ["oversized-hoje-eu-so-existo", "moletom-gola-careca-hoje-eu-so-existo-m-preta"])],
      legenda="""Bem-vindo ao limbo entre o Natal e o Ano Novo. 🫠
 
 Que dia é hoje? Ninguém sabe.
@@ -389,12 +386,11 @@ Pra usar no churrasco de fim de ano e descobrir rapidinho quem da família não 
 # ------------------------------------------------------------------ 17
 dict(dia=17, data="2026-12-29", slug="nunca-uma-melhoria-retrospectiva", formato="Carrossel",
      chip="RETROSPECTIVA 2026",
-     produto="Nunca uma melhoria. Sempre uma piora (camiseta, caneca, garrafa)",
+     produto="Nunca uma melhoria. Sempre uma piora (camiseta, caneca)",
      slides=[D("nunca-uma-melhoria"),
              F("camiseta-nunca-uma-melhoria-m-preta", CAM),
              A("camisetas-e-oversized", "nunca-uma-melhoria", "escura"),
              F("caneca-nunca-uma-melhoria-branca", CAN),
-             F("garrafa-nunca-uma-melhoria-queta-roxa", GAR),
              CTA("2026 em uma frase.<br><em>De nada.</em>", ["camiseta-nunca-uma-melhoria-f-branca", "caneca-nunca-uma-melhoria-branca"])],
      legenda="""Retrospectiva 2026, versão sincera: 📉
 
@@ -403,7 +399,7 @@ Abril: "calma, ainda dá"
 Agosto: "pelo menos tenho saúde"
 Dezembro: nunca uma melhoria. Sempre uma piora.
 
-A gente fez a camiseta, a caneca e a garrafa. Porque se é pra piorar, que seja hidratado e com café. ☕💧
+A gente fez a camiseta e a caneca. Porque se é pra piorar, que seja pelo menos com café. ☕
 
 👉 Arrasta e escolhe o seu formato de resumo do ano.
 
@@ -433,13 +429,13 @@ Comenta só "KKKKKK" se você entendeu tudo. 👇
 # ------------------------------------------------------------------ 19
 dict(dia=19, data="2026-12-31", slug="metas-para-2027-evite-acidentes", formato="Carrossel",
      chip="RÉVEILLON: METAS PARA 2027",
-     produto="Evite acidentes. Faça de propósito (camiseta, garrafa, caneca)",
+     produto="Evite acidentes. Faça de propósito (camiseta, oversized, caneca)",
      slides=[D("evite-acidentes-faca-de-proposito"),
              F("camiseta-evite-acidentes-faca-de-proposito-m-branca", CAM),
              A("camisetas-e-oversized", "evite-acidentes-faca-de-proposito", "clara"),
-             F("garrafa-evite-acidentes-faca-de-proposito-queta-azul", GAR),
+             F("oversized-evite-acidentes-faca-de-proposito", OVS),
              F("caneca-evite-acidentes-faca-de-proposito-branca", CAN),
-             CTA("Meta 2027:<br><em>errar de propósito.</em>", ["camiseta-evite-acidentes-faca-de-proposito-m-preta", "garrafa-evite-acidentes-faca-de-proposito-queta-azul"])],
+             CTA("Meta 2027:<br><em>errar de propósito.</em>", ["camiseta-evite-acidentes-faca-de-proposito-m-preta", "caneca-evite-acidentes-faca-de-proposito-preta"])],
      legenda="""Metas para 2027: 🥂
 
 ❌ Parar de fazer besteira
@@ -449,7 +445,7 @@ Evite acidentes. Faça de propósito. Assim, quando der errado, pelo menos foi p
 
 A gente deseja pra você um 2027 cheio de decisões ruins tomadas com muita convicção. 🎆
 
-👉 Arrasta: camiseta branca (combina com o réveillon), garrafa e caneca.
+👉 Arrasta: camiseta branca (combina com o réveillon), oversized e caneca.
 
 Comenta a pior decisão que você vai tomar em 2027. A nossa foi postar isso. 👇
 
@@ -462,7 +458,7 @@ Feliz Ano Novo da Roupa de Domingo! 🍾
 dict(dia=20, data="2027-01-01", slug="acordei-disposto-1-de-janeiro", formato="Foto única",
      chip="1º DE JANEIRO, 14H",
      produto="Moletom gola careca Acordei disposto (cinza)",
-     slides=[F("moletom-gola-careca-acordei-disposto-cinza", MGC)],
+     slides=[F("moletom-gola-careca-acordei-disposto-m-cinza", MGC)],
      legenda="""Feliz 2027! ✨
 
 Acordei disposto.
@@ -622,14 +618,13 @@ Comenta onde você não devia estar agora. A gente começa: no trabalho, rolando
 # ------------------------------------------------------------------ 28
 dict(dia=28, data="2027-01-09", slug="teu-cu-a-resposta-universal", formato="Carrossel",
      chip="HUMOR ÁCIDO: A RESPOSTA UNIVERSAL",
-     produto="Teu cu (camiseta, oversized, caneca, garrafa)",
+     produto="Teu cu (camiseta, oversized, caneca)",
      slides=[D("teu-cu"),
              F("camiseta-teu-cu-m-preta", CAM),
              A("camisetas-e-oversized", "teu-cu", "escura"),
              F("oversized-teu-cu", OVS),
              F("caneca-teu-cu-branca", CAN),
-             F("garrafa-teu-cu-queta-azul", GAR),
-             CTA("Duas palavras.<br><em>Resolve tudo.</em>", ["camiseta-teu-cu-m-branca", "garrafa-teu-cu-queta-azul"])],
+             CTA("Duas palavras.<br><em>Resolve tudo.</em>", ["camiseta-teu-cu-m-branca", "caneca-teu-cu-preta"])],
      legenda="""Pergunta: qualquer uma.
 Resposta: 👉 Teu cu.
 
@@ -639,7 +634,7 @@ Resposta: 👉 Teu cu.
 
 Duas palavras. Zero explicação. Funciona desde a 5ª série e nunca saiu de moda.
 
-👉 Arrasta: camiseta, oversized, caneca e garrafa. Escolhe o formato da sua resposta.
+👉 Arrasta: camiseta, oversized e caneca. Escolhe o formato da sua resposta.
 
 ⚠️ Contém palavrão. Não use na entrevista de emprego (ou use, a gente não manda em você).
 
@@ -672,7 +667,7 @@ dict(dia=30, data="2027-01-11", slug="as-13-melhores-frases-ja-ditas", formato="
      produto="As 13 melhores frases já ditas (camiseta, moletom gola careca, caneca)",
      slides=[F("camiseta-13-melhores-frases-ja-ditas-m-preta", CAM),
              A("camisetas-e-oversized", "13-melhores-frases-ja-ditas", "escura"),
-             F("moletom-gola-careca-13-melhores-frases-ja-ditas-cinza", MGC),
+             F("moletom-gola-careca-13-melhores-frases-ja-ditas-m-cinza", MGC),
              F("caneca-13-melhores-frases-ja-ditas-branca", CAN),
              CTA("13 frases.<br><em>Zero sentido.</em>", ["camiseta-13-melhores-frases-ja-ditas-m-branca", "caneca-13-melhores-frases-ja-ditas-branca"])],
      legenda="""As 13 melhores frases já ditas (contém ironia). 📜
@@ -704,31 +699,31 @@ dict(n=1, slug="roupa-que-fala-por-voce", risco=False,
      cenas=[V("camiseta-hoje-eu-so-existo-f-preta", "Hoje eu só existo<br>(e olhe lá)", "Camiseta"),
             V("caneca-te-ouvi-so-nao-escutei-branca", "Te ouvi.<br>Só não escutei.", "Caneca"),
             V("camiseta-na-minha-maquina-funciona-m-preta", "Na minha<br>máquina funciona", "Camiseta"),
-            V("garrafa-evite-acidentes-faca-de-proposito-queta-preta", "Evite acidentes.<br>Faça de propósito", "Garrafa")],
+            V("caneca-evite-acidentes-faca-de-proposito-preta", "Evite acidentes.<br>Faça de propósito", "Caneca")],
      cta="Escolha a sua<br><em>indireta.</em>",
-     texto="Roupa que fala o que você não pode falar em voz alta. 😶 Camisetas, moletons, canecas e garrafas com humor de péssima qualidade (e algodão de ótima). Escolha a sua indireta no site. 👉",
+     texto="Roupa que fala o que você não pode falar em voz alta. 😶 Camisetas, moletons e canecas com humor de péssima qualidade (e algodão de ótima). Escolha a sua indireta no site. 👉",
      titulo="Indiretas que você pode vestir", botao="Comprar agora"),
 dict(n=2, slug="presentes-de-fim-de-ano", risco=False,
      gancho="Presente que<br><em>não é meia.</em>",
      cenas=[V("caneca-criticar-e-facil-branca", "Criticar é fácil.<br>Quero ver fazer pior", "Para o chefe"),
-            V("garrafa-evite-acidentes-faca-de-proposito-queta-preta", "Evite acidentes.<br>Faça de propósito", "Para o caótico"),
+            V("oversized-evite-acidentes-faca-de-proposito", "Evite acidentes.<br>Faça de propósito", "Para o caótico"),
             V("caneca-te-ouvi-so-nao-escutei-branca", "Te ouvi.<br>Só não escutei.", "Para o do áudio"),
             V("camiseta-mais-inutil-que-feriado-no-domingo-m-preta", "Mais inútil que<br>feriado no domingo", "Para o cunhado")],
      cta="Presente que<br><em>dá risada.</em>",
-     texto="Amigo secreto, cunhado, chefe, aquela tia: tem presente engraçado pra todo mundo (menos meia). 🎁 Canecas, garrafas, camisetas e moletons com frases que fazem rir na hora de abrir.",
+     texto="Amigo secreto, cunhado, chefe, aquela tia: tem presente engraçado pra todo mundo (menos meia). 🎁 Canecas, camisetas e moletons com frases que fazem rir na hora de abrir.",
      titulo="Presentes engraçados de fim de ano", botao="Comprar agora"),
 dict(n=3, slug="para-devs", risco=False,
      gancho="Para quem trabalha<br><em>com tecnologia</em><br>(e com desculpas)",
      cenas=[V("camiseta-na-minha-maquina-funciona-m-preta", "Na minha<br>máquina funciona", "Camiseta"),
             V("oversized-na-minha-maquina-funciona", "Funciona<br>em oversized também", "Oversized"),
-            V("garrafa-criticar-e-facil-queta-preta", "Criticar é fácil.<br>Quero ver fazer pior", "Pro code review"),
+            V("caneca-criticar-e-facil-preta", "Criticar é fácil.<br>Quero ver fazer pior", "Pro code review"),
             V("camiseta-se-nao-puder-ajudar-atrapalhe-m-preta", "Se não puder ajudar,<br>atrapalhe", "Camiseta")],
      cta="Deploy de sexta?<br><em>Veste isso.</em>",
-     texto="Na minha máquina funciona. 💻 A desculpa oficial da TI agora em camiseta e oversized, com garrafa pro code review. Pra daily, pra reunião e pra quando o deploy de sexta der ruim.",
+     texto="Na minha máquina funciona. 💻 A desculpa oficial da TI agora em camiseta e oversized, com caneca pro code review. Pra daily, pra reunião e pra quando o deploy de sexta der ruim.",
      titulo="A desculpa oficial da TI", botao="Comprar agora"),
 dict(n=4, slug="preguica-oficial", risco=False,
      gancho="Coleção<br><em>preguiça oficial</em>",
-     cenas=[V("moletom-gola-careca-acordei-disposto-cinza", "Acordei disposto<br>(a voltar a dormir)", "Moletom"),
+     cenas=[V("moletom-gola-careca-acordei-disposto-m-cinza", "Acordei disposto<br>(a voltar a dormir)", "Moletom"),
             V("oversized-hoje-eu-so-existo", "Hoje eu só existo<br>(e olhe lá)", "Oversized"),
             V("caneca-desenhista-da-bandeira-do-japao-branca", "Mais preguiçoso que o desenhista<br>da bandeira do Japão", "Caneca"),
             V("camiseta-mais-inutil-que-feriado-no-domingo-m-branca", "Mais inútil que<br>feriado no domingo", "Camiseta")],
@@ -739,19 +734,19 @@ dict(n=5, slug="paciencia-zero", risco=False,
      gancho="Nível de paciência:<br><em>0%</em>",
      cenas=[V("camiseta-paciencia-coice-de-porco-m-preta", "Minha paciência está mais<br>curta que coice de porco", "Camiseta"),
             V("camiseta-te-ouvi-so-nao-escutei-f-preta", "Te ouvi.<br>Só não escutei.", "Camiseta"),
-            V("garrafa-criticar-e-facil-queta-preta", "Criticar é fácil.<br>Quero ver fazer pior", "Garrafa"),
+            V("caneca-criticar-e-facil-branca", "Criticar é fácil.<br>Quero ver fazer pior", "Caneca"),
             V("caneca-nunca-uma-melhoria-branca", "Nunca uma melhoria.<br>Sempre uma piora", "Caneca")],
      cta="Responda sem<br><em>abrir a boca.</em>",
-     texto="Pra quando a paciência acabou, mas a educação ainda não. 🙂 Frases prontas estampadas em camisetas, canecas e garrafas. Responda sem abrir a boca.",
+     texto="Pra quando a paciência acabou, mas a educação ainda não. 🙂 Frases prontas estampadas em camisetas e canecas. Responda sem abrir a boca.",
      titulo="Respostas prontas pra vestir", botao="Comprar agora"),
 dict(n=6, slug="ditados-errados", risco=False,
      gancho="Ditados populares<br><em>(quase certos)</em>",
      cenas=[V("camiseta-em-terra-de-olho-quem-tem-cego-m-preta", "Em terra de olho<br>quem tem cego... errei", "Camiseta"),
             V("caneca-eu-prefiro-morrer-do-que-perder-a-vida-branca", "Eu prefiro morrer do<br>que perder a vida!", "Caneca"),
-            V("garrafa-mais-perdido-que-azeitona-na-boca-de-banguelo-queta-azul", "Mais perdido que azeitona<br>na boca de banguelo", "Garrafa"),
+            V("caneca-mais-perdido-que-azeitona-na-boca-de-banguelo-branca", "Mais perdido que azeitona<br>na boca de banguelo", "Caneca"),
             V("camiseta-natural-quanto-luz-do-poste-f-preta", "Tão natural quanto<br>a luz do poste", "Camiseta")],
      cta="Sabedoria popular.<br><em>Com defeito.</em>",
-     texto="Sabedoria popular com pequenos defeitos de fabricação. 🤔 Camisetas, canecas e garrafas com os ditados mais (in)corretos do Brasil.",
+     texto="Sabedoria popular com pequenos defeitos de fabricação. 🤔 Camisetas e canecas com os ditados mais (in)corretos do Brasil.",
      titulo="Ditados populares (quase certos)", botao="Comprar agora"),
 dict(n=7, slug="canecas-cafe-com-deboche", risco=False,
      gancho="Café com<br><em>deboche</em>",

@@ -56,7 +56,6 @@ em{{font-style:normal;color:var(--lime)}}
 .url em{{color:#5a6b00}}
 .swipe{{position:absolute;right:56px;top:50%;transform:translateY(-50%);background:rgba(15,15,16,.9);color:var(--lime);
   font:800 40px/1 Archivo;width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center}}
-.count{{position:absolute;right:56px;top:136px;font:700 18px/1 Grotesk;color:#fff;background:rgba(15,15,16,.75);padding:8px 12px;border-radius:999px;letter-spacing:.08em}}
 .card{{background:#fff;border-radius:26px;overflow:hidden}}
 .card img{{width:100%;height:100%;object-fit:cover;display:block}}
 """
@@ -69,8 +68,8 @@ def crop_photo(img, zoom=None, fy=None):
     src = Image.open(os.path.join(PROD, img)).convert("RGB")
     S = src.width
     kind = img.split("-")[0]
-    dz = {"camiseta": (1.0, .5), "oversized": (1.05, .5), "moletom": (1.1, .55),
-          "caneca": (1.0, .5), "garrafa": (1.22, .5)}[kind]
+    dz = {"camiseta": (1.0, .5), "oversized": (1.05, .5), "moletom": (1.0, .5),
+          "caneca": (1.0, .5)}[kind]
     zoom = zoom or dz[0]
     fy = fy if fy is not None else dz[1]
     h = S / zoom
@@ -98,10 +97,9 @@ def s_foto(s, p, i, n):
     label = s.get("label") or (p["chip"] if i == 0 else None)
     chip = f'<div class="chip">{label}</div>' if label else ""
     swipe = '<div class="swipe">→</div>' if (i == 0 and n > 1) else ""
-    count = f'<div class="count">{i+1}/{n}</div>' if n > 1 else ""
     preco = f'<b><small>A PARTIR DE</small>{s["preco"]}</b>' if s.get("preco") else ""
     return f"""<img src="{furl(crop_photo(s['img'], s.get('zoom'), s.get('fy')))}" style="position:absolute;inset:0;width:100%;height:100%">
-{chip}{LOGO}{count}{swipe}
+{chip}{LOGO}{swipe}
 <div class="tag"><span>{s['tag']}</span>{preco}</div>
 <div class="url">roupadedomingo<em>.com.br</em></div>"""
 
@@ -113,10 +111,9 @@ def s_dobrada(s, p, i, n):
     label = s.get("label") or (p["chip"] if i == 0 else None)
     chip = f'<div class="chip">{label}</div>' if label else ""
     swipe = '<div class="swipe">→</div>' if (i == 0 and n > 1) else ""
-    count = f'<div class="count">{i+1}/{n}</div>' if n > 1 else ""
     preco = f'<b><small>A PARTIR DE</small>{s["preco"]}</b>' if s.get("preco") else ""
     return f"""<img src="{furl(os.path.join(FOLD, s['img']))}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
-{chip}{LOGO}{count}{swipe}
+{chip}{LOGO}{swipe}
 <div class="tag"><span>{s['tag']}</span>{preco}</div>"""
 
 
@@ -128,9 +125,8 @@ def s_arte(s, p, i, n):
     maxw, maxh = 900, 900
     k = min(maxw / aw, maxh / ah)
     w, h = int(aw * k), int(ah * k)
-    count = f'<div class="count">{i+1}/{n}</div>' if n > 1 else ""
     return f"""<div style="position:absolute;inset:0;background:{bg}"></div>
-<div class="chip">A estampa, de perto</div>{LOGO}{count}
+<div class="chip">A estampa, de perto</div>{LOGO}
 <img src="{furl(path)}" style="position:absolute;left:{(W-w)//2}px;top:{200 + (950-h)//2}px;width:{w}px;height:{h}px">
 <div style="position:absolute;left:56px;right:56px;bottom:56px;display:flex;justify-content:space-between;align-items:center;
 font:500 24px/1.3 Grotesk;color:{fg};opacity:.8"><span>Arte original da loja, a mesma impressa na peça.</span><span style="font-weight:700">roupadedomingo.com.br</span></div>"""
@@ -139,7 +135,7 @@ font:500 24px/1.3 Grotesk;color:{fg};opacity:.8"><span>Arte original da loja, a 
 def s_cta(s, p, i, n):
     a, b = s["imgs"]
     return f"""<div style="position:absolute;inset:0;background:radial-gradient(900px 700px at 85% -10%,rgba(215,255,62,.16),transparent 60%),#0f0f10"></div>
-<div class="chip">{p['chip']}</div>{LOGO}<div class="count">{i+1}/{n}</div>
+<div class="chip">{p['chip']}</div>{LOGO}
 <div style="position:absolute;left:56px;right:56px;top:170px;font:800 84px/1.0 Archivo;letter-spacing:-.03em">{s['titulo']}</div>
 <div class="card" style="position:absolute;left:70px;top:480px;width:450px;height:560px;transform:rotate(-3deg)"><img src="{furl(crop_photo(a))}"></div>
 <div class="card" style="position:absolute;right:70px;top:450px;width:450px;height:560px;transform:rotate(3deg)"><img src="{furl(crop_photo(b))}"></div>
@@ -151,7 +147,7 @@ def s_cta(s, p, i, n):
 def s_capa(s, p, i, n):
     cells = "".join(f'<div class="card"><img src="{furl(crop_photo(x))}"></div>' for x in s["imgs"])
     return f"""<div style="position:absolute;inset:0;background:radial-gradient(900px 700px at 85% -10%,rgba(215,255,62,.16),transparent 60%),#0f0f10"></div>
-<div class="chip">{p['chip']}</div>{LOGO}<div class="count">1/{n}</div>
+<div class="chip">{p['chip']}</div>{LOGO}
 <div style="position:absolute;left:56px;right:56px;top:160px;font:800 76px/1.0 Archivo;letter-spacing:-.03em">{s['titulo']}</div>
 <div style="position:absolute;left:56px;right:56px;top:350px;font:500 30px/1.3 Grotesk;color:var(--mute)">{s['sub']}</div>
 <div style="position:absolute;left:56px;right:56px;top:430px;bottom:130px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:16px">{cells}</div>

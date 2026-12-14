@@ -149,7 +149,7 @@ class Scene:
         src = Image.open(os.path.join(PROD, c["img"])).convert("RGB")
         kind = c["img"].split("-")[0]
         self.zoom0 = {"garrafa": 1.25, "caneca": 1.05}.get(kind, 1.0)
-        self.cy, self.base = {"camiseta": (1090, 1650), "oversized": (1050, 1560), "moletom": (1060, 1560)}.get(kind, (1010, 1480))
+        self.cy, self.base = {"camiseta": (1090, 1650), "oversized": (1050, 1560), "moletom": (1120, 1300)}.get(kind, (1010, 1480))
         self.src = src.resize((1700, 1700), Image.LANCZOS)
         a = np.asarray(src)
         corners = np.concatenate([a[:40, :40].reshape(-1, 3), a[:40, -40:].reshape(-1, 3), a[-40:, :40].reshape(-1, 3), a[-40:, -40:].reshape(-1, 3)])
