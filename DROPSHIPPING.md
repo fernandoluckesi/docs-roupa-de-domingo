@@ -97,7 +97,7 @@ Atualiza `Fulfillment` e espelha no `Order` (`SHIPPED`/`DELIVERED` + `trackingCo
 | 6–7                      | CE/PI/MA/N/CO  | 10–15 dias / R$ 26,90 | 5 dias / R$ 42,90 |
 | 8–9                      | PR/SC/RS       | 6–9 dias / R$ 18,90   | 3 dias / R$ 31,90 |
 
-Frete grátis acima de `FREE_SHIPPING_THRESHOLD_CENTS` (padrão R$ 249,00) ou com cupom `FREE_SHIPPING`.
+Frete grátis acima de `FREE_SHIPPING_THRESHOLD_CENTS` (padrão R$ 500,00) ou com cupom `FREE_SHIPPING`.
 
 ## Trocar por um provider real
 

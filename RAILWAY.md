@@ -45,7 +45,7 @@ Projeto Railway: **overflowing-perception**, ambiente `production`
 | `PRINT_WEBHOOK_SECRET`          | `${{secret(48)}}`                        | Gerado pelo Railway. Vai na URL do webhook da Printful |
 | `PRINTFUL_STORE_ID`             | `19007611`                               | Loja "Roupa de Domingo" |
 | `PRINTFUL_CONFIRM_ORDERS`       | `false`                                  | Rascunho na Printful, sem cobrança |
-| `FREE_SHIPPING_THRESHOLD_CENTS` | `24900`                                  | |
+| `FREE_SHIPPING_THRESHOLD_CENTS` | `50000`                                  | |
 
 `PORT` não precisa ser definida: o Railway injeta, e o backend já a lê.
 
