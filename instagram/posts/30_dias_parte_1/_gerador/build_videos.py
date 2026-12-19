@@ -15,7 +15,7 @@ import sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-from posts30 import VIDEOS
+from posts30 import MOSTRAR_PRECO, VIDEOS
 
 PROD, OUT = sys.argv[1:3]
 ONLY = sys.argv[3:]
@@ -128,7 +128,7 @@ def radial_bg():
 
 BGIMG = radial_bg()
 
-PRECO = {"camiseta": "R$ 99,90", "oversized": "R$ 99,90", "moletom": "R$ 144,90", "caneca": "R$ 64,90", "garrafa": "R$ 69,90"}
+PRECO = {"camiseta": "R$ 99,90", "oversized": "R$ 99,90", "moletom": "R$ 134,90", "caneca": "R$ 64,90"}
 ESPECIAL = {"camiseta-voto-e-secreto-opiniao-nao": "R$ 89,90", "camiseta-kkkkkkkkk-chorei": "R$ 89,90",
             "camiseta-voce-nao-devia-estar-aqui": "R$ 119,90", "moletom-socialmente-indisponivel": "R$ 219,90",
             "caneca-aceita-que-doi-menos": "R$ 69,90", "moletom-gola-careca": "R$ 134,90"}
@@ -148,7 +148,7 @@ class Scene:
     def __init__(self, c):
         src = Image.open(os.path.join(PROD, c["img"])).convert("RGB")
         kind = c["img"].split("-")[0]
-        self.zoom0 = {"garrafa": 1.25, "caneca": 1.05}.get(kind, 1.0)
+        self.zoom0 = {"caneca": 1.05}.get(kind, 1.0)
         self.cy, self.base = {"camiseta": (1090, 1650), "oversized": (1050, 1560), "moletom": (1120, 1300)}.get(kind, (1010, 1480))
         self.src = src.resize((1700, 1700), Image.LANCZOS)
         a = np.asarray(src)
@@ -156,7 +156,7 @@ class Scene:
         self.bgc = tuple(int(x) for x in np.median(corners, axis=0)) + (255,)
         self.phrase = text_block(re.sub(r"</?(BR|EM)>", lambda m: m.group(0).lower(), c["frase"].upper()), "archivo-900.ttf", 940, 84, lh=1.02)
         self.tag = pill(c["tag"].upper(), "space-grotesk-700.ttf", 30, WHITE, (15, 15, 16, 240))
-        self.price = pill("A PARTIR DE " + preco(c["img"]), "archivo-800.ttf", 36, INK, LIME + (255,))
+        self.price = pill("A PARTIR DE " + preco(c["img"]), "archivo-800.ttf", 36, INK, LIME + (255,)) if MOSTRAR_PRECO else None
         self.url = pill("roupadedomingo.com.br", "space-grotesk-700.ttf", 28, INK, (255, 255, 255, 235))
 
     def frame(self, t, dur):
@@ -177,9 +177,12 @@ class Scene:
         # etiqueta
         b = back((t - 0.35) / 0.4)
         if b > 0:
-            row = Image.new("RGBA", (self.tag.width + self.price.width + 14, max(self.tag.height, self.price.height)), (0, 0, 0, 0))
-            row.alpha_composite(self.tag, (0, (row.height - self.tag.height) // 2))
-            row.alpha_composite(self.price, (self.tag.width + 14, (row.height - self.price.height) // 2))
+            if self.price is None:
+                row = self.tag
+            else:
+                row = Image.new("RGBA", (self.tag.width + self.price.width + 14, max(self.tag.height, self.price.height)), (0, 0, 0, 0))
+                row.alpha_composite(self.tag, (0, (row.height - self.tag.height) // 2))
+                row.alpha_composite(self.price, (self.tag.width + 14, (row.height - self.price.height) // 2))
             sc = max(0.01, b)
             row2 = row.resize((max(1, int(row.width * sc)), max(1, int(row.height * sc))), Image.BILINEAR)
             paste(fr, row2, (W - row2.width) / 2, 1480 + (row.height - row2.height) / 2)
@@ -229,7 +232,7 @@ class Cta:
         self.thumbs = thumbs
         self.btn = pill("COMPRAR AGORA  →", "archivo-900.ttf", 52, INK, LIME + (255,), padx=56, pady=34)
         self.url = text_block("roupadedomingo<em>.com.br</em>", "space-grotesk-700.ttf", 960, 40)
-        self.sub = text_block("Camisetas • Moletons • Canecas • Garrafas", "space-grotesk-500.ttf", 960, 32, color=MUTE)
+        self.sub = text_block("Camisetas • Moletons • Canecas", "space-grotesk-500.ttf", 960, 32, color=MUTE)
 
     def frame(self, t, dur):
         fr = BGIMG.copy()

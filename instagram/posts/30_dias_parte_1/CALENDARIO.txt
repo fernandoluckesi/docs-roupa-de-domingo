@@ -1,44 +1,46 @@
 CALENDÁRIO INSTAGRAM - ROUPA DE DOMINGO - 30 DIAS (PARTE 1)
-Período: 13/12/2026 (domingo) a 11/01/2027 (segunda) | 1 post por dia, sugestão 19h
+Período: 18/12/2026 (sexta) a 16/01/2027 (sábado) | 1 post por dia, sugestão 19h
 Formatos: 13 carrosséis + 17 fotos únicas | todas as imagens 1080x1350 (feed 4:5)
-8 carrosséis abrem com foto realista da camiseta dobrada (dias 04, 09, 11, 15, 17, 19, 23 e 28).
+8 carrosséis abrem com foto realista da camiseta dobrada (dias 04, 06, 10, 12, 14, 18, 23 e 27).
 Cada pasta dia-XX tem as imagens numeradas na ordem de postagem e o legenda.txt pronto para copiar.
 Vídeos de anúncio pago: pasta videos-anuncios (ver textos-dos-anuncios.txt).
 Para regerar ou editar: pasta _gerador (LEIA-ME.txt).
 
 DIA  DATA        SEMANA   FORMATO        TEMA                                         PRODUTO
-01   13/12/2026  domingo  Carrossel (5)  DOMINGO, MODO ECONOMIA                       Desenhista da bandeira do Japão (garrafa, camiseta, caneca)
-02   14/12/2026  segunda  Foto única     SEGUNDA-FEIRA COLABORATIVA                   Camiseta Se não puder ajudar, atrapalhe (preta)
-03   15/12/2026  terça    Foto única     TEMPORADA DE CONFRATERNIZAÇÃO                Caneca Pra quem tem Alzheimer toda festa é surpresa (branca)
-04   16/12/2026  quarta   Carrossel (5)  PRÉ-CEIA, PÓS-DIETA                          Camiseta Deita vai e dieta vem (feminina e masculina)
-05   17/12/2026  quinta   Foto única     PARA CASAIS (HONESTOS)                       Caneca Aceita que dói menos (dói igual) (branca)
-06   18/12/2026  sexta    Carrossel (7)  GUIA DE AMIGO SECRETO                        Guia de presentes por tipo de humor (vários produtos)
-07   19/12/2026  sábado   Foto única     DITADO POPULAR (QUASE)                       Camiseta Em terra de olho quem tem cego (errei) (preta)
-08   20/12/2026  domingo  Foto única     PREVISÃO DO TEMPO: ÁCIDA                     Camiseta Quando chove merda nunca é garoa (preta)
-09   21/12/2026  segunda  Carrossel (6)  HUMOR POLÍTICO (SEM PARTIDO, COM DEBOCHE)    Comunista de iPhone (camiseta, caneca, garrafa)
-10   22/12/2026  terça    Foto única     RETROSPECTIVA 2026                           Caneca Bem no ano do meu aniversário (branca)
-11   23/12/2026  quarta   Carrossel (6)  TREINO PARA A CEIA                           Te ouvi. Só não escutei (camiseta, caneca, garrafa)
-12   24/12/2026  quinta   Carrossel (6)  VÉSPERA DE NATAL                             Kit sobrevivência da ceia (vários produtos)
-13   25/12/2026  sexta    Foto única     FELIZ NATAL (E FARTO)                        Camiseta Sou gordo e não nego (preta)
-14   26/12/2026  sábado   Foto única     HUMOR ÁCIDO: RESSACA DE NATAL                Camiseta Sou gordo mas posso emagrecer (preta)
-15   27/12/2026  domingo  Carrossel (6)  O LIMBO ENTRE NATAL E ANO NOVO               Hoje eu só existo (oversized, moletom gola careca, camiseta)
-16   28/12/2026  segunda  Foto única     HUMOR POLÍTICO (CUIDADO, PEGA)               Camiseta Qual a diferença de um soco e um aluno de federal? (preta)
-17   29/12/2026  terça    Carrossel (6)  RETROSPECTIVA 2026                           Nunca uma melhoria. Sempre uma piora (camiseta, caneca, garrafa)
-18   30/12/2026  quarta   Foto única     REAÇÃO OFICIAL A 2026                        Camiseta KKKKKKKKK KKKKKKKKK (chorei) (branca)
-19   31/12/2026  quinta   Carrossel (6)  RÉVEILLON: METAS PARA 2027                   Evite acidentes. Faça de propósito (camiseta, garrafa, caneca)
-20   01/01/2027  sexta    Foto única     1º DE JANEIRO, 14H                           Moletom gola careca Acordei disposto (cinza)
-21   02/01/2027  sábado   Foto única     HUMOR ÁCIDO: FATURA DE JANEIRO               Camiseta É de cair o cu da bunda (preta)
-22   03/01/2027  domingo  Foto única     CANTADA DE VERÃO                             Camiseta Gata, não sou Airton Senna mas quero me acabar nas suas curvas (preta)
-23   04/01/2027  segunda  Carrossel (6)  VOLTA AO TRABALHO (INFELIZMENTE)             Na minha máquina funciona (camiseta dobrada, oversized, camiseta) + caneca Te ouvi pra daily
-24   05/01/2027  terça    Foto única     HUMOR ÁCIDO (NÍVEL: CANCELAMENTO)            Camiseta Qual a diferença de copyright e uma feminista? (preta)
-25   06/01/2027  quarta   Carrossel (5)  HUMOR ÁCIDO: KIT CASAL                       Tão feio que a lágrima sai pelo ouvido + Tão feio que faz pipoca
-26   07/01/2027  quinta   Foto única     LACREI (OFICIALMENTE)                        Camiseta Lugar de mulher é... onde ela quiser (lacrei) (feminina, branca)
-27   08/01/2027  sexta    Foto única     AVISO IMPORTANTE                             Camiseta Você não devia estar aqui (preta)
-28   09/01/2027  sábado   Carrossel (7)  HUMOR ÁCIDO: A RESPOSTA UNIVERSAL            Teu cu (camiseta, oversized, caneca, garrafa)
-29   10/01/2027  domingo  Foto única     PARA OS CRÍTICOS DE PLANTÃO                  Caneca Criticar é fácil. Quero ver fazer pior (branca)
-30   11/01/2027  segunda  Carrossel (5)  CONTÉM IRONIA                                As 13 melhores frases já ditas (camiseta, moletom gola careca, caneca)
+01   18/12/2026  sexta    Carrossel (7)  GUIA DE AMIGO SECRETO                        Guia de presentes por tipo de humor (vários produtos)
+02   19/12/2026  sábado   Foto única     TEMPORADA DE CONFRATERNIZAÇÃO                Caneca Pra quem tem Alzheimer toda festa é surpresa (branca)
+03   20/12/2026  domingo  Foto única     PREVISÃO DO TEMPO: ÁCIDA                     Camiseta Quando chove merda nunca é garoa (preta)
+04   21/12/2026  segunda  Carrossel (5)  PRÉ-CEIA, PÓS-DIETA                          Camiseta Dieta vai e dieta vem (feminina e masculina)
+05   22/12/2026  terça    Foto única     RETROSPECTIVA 2026                           Caneca Bem no ano do meu aniversário (branca)
+06   23/12/2026  quarta   Carrossel (5)  TREINO PARA A CEIA                           Te ouvi. Só não escutei (camiseta, caneca)
+07   24/12/2026  quinta   Carrossel (6)  VÉSPERA DE NATAL                             Kit sobrevivência da ceia (vários produtos)
+08   25/12/2026  sexta    Foto única     FELIZ NATAL (E FARTO)                        Camiseta Sou gordo e não nego (preta)
+09   26/12/2026  sábado   Foto única     HUMOR ÁCIDO: RESSACA DE NATAL                Camiseta Sou gordo mas posso emagrecer (preta)
+10   27/12/2026  domingo  Carrossel (6)  O LIMBO ENTRE NATAL E ANO NOVO               Hoje eu só existo (oversized, moletom gola careca, camiseta)
+11   28/12/2026  segunda  Foto única     HUMOR POLÍTICO (CUIDADO, PEGA)               Camiseta Qual a diferença de um soco e um aluno de federal? (preta)
+12   29/12/2026  terça    Carrossel (5)  RETROSPECTIVA 2026                           Nunca uma melhoria. Sempre uma piora (camiseta, caneca)
+13   30/12/2026  quarta   Foto única     REAÇÃO OFICIAL A 2026                        Camiseta KKKKKKKKK KKKKKKKKK (chorei) (branca)
+14   31/12/2026  quinta   Carrossel (6)  RÉVEILLON: METAS PARA 2027                   Evite acidentes. Faça de propósito (camiseta, oversized, caneca)
+15   01/01/2027  sexta    Foto única     1º DE JANEIRO, 14H                           Moletom gola careca Acordei disposto (cinza)
+16   02/01/2027  sábado   Foto única     HUMOR ÁCIDO: FATURA DE JANEIRO               Camiseta É de cair o cu da bunda (preta)
+17   03/01/2027  domingo  Foto única     CANTADA DE VERÃO                             Camiseta Gata, não sou Airton Senna mas quero me acabar nas suas curvas (preta)
+18   04/01/2027  segunda  Carrossel (6)  VOLTA AO TRABALHO (INFELIZMENTE)             Na minha máquina funciona (camiseta dobrada, oversized, camiseta) + caneca Te ouvi pra daily
+19   05/01/2027  terça    Foto única     HUMOR ÁCIDO (NÍVEL: CANCELAMENTO)            Camiseta Qual a diferença de copyright e uma feminista? (preta)
+20   06/01/2027  quarta   Carrossel (5)  HUMOR ÁCIDO: KIT CASAL                       Tão feio que a lágrima sai pelo ouvido + Tão feio que faz pipoca
+21   07/01/2027  quinta   Foto única     LACREI (OFICIALMENTE)                        Camiseta Lugar de mulher é... onde ela quiser (lacrei) (feminina, branca)
+22   08/01/2027  sexta    Foto única     AVISO IMPORTANTE                             Camiseta Você não devia estar aqui (preta)
+23   09/01/2027  sábado   Carrossel (6)  HUMOR ÁCIDO: A RESPOSTA UNIVERSAL            Teu cu (camiseta, oversized, caneca)
+24   10/01/2027  domingo  Carrossel (5)  DOMINGO, MODO ECONOMIA                       Desenhista da bandeira do Japão (moletom, camiseta, caneca)
+25   11/01/2027  segunda  Foto única     SEGUNDA-FEIRA COLABORATIVA                   Camiseta Se não puder ajudar, atrapalhe (preta)
+26   12/01/2027  terça    Foto única     PARA CASAIS (HONESTOS)                       Caneca Aceita que dói menos (dói igual) (branca)
+27   13/01/2027  quarta   Carrossel (5)  HUMOR POLÍTICO (SEM PARTIDO, COM DEBOCHE)    Comunista de iPhone (camiseta, caneca)
+28   14/01/2027  quinta   Foto única     PARA OS CRÍTICOS DE PLANTÃO                  Caneca Criticar é fácil. Quero ver fazer pior (branca)
+29   15/01/2027  sexta    Carrossel (5)  CONTÉM IRONIA                                As 13 melhores frases já ditas (camiseta, moletom gola careca, caneca)
+30   16/01/2027  sábado   Foto única     DITADO POPULAR (QUASE)                       Camiseta Em terra de olho quem tem cego (errei) (preta)
 
 OBSERVAÇÕES
-- Dias 14, 16, 21, 24, 25 e 28 são de humor ácido/político pesado: bons para engajamento orgânico, evite impulsionar.
-- Dia 06 (guia de amigo secreto) e dia 12 (kit da ceia) são os melhores para impulsionar no período de Natal.
-- Confira prazos de entrega para o Natal antes de postar os dias 06 e 11; as legendas não prometem data.
+- Dias 09, 11, 16, 19, 20, 23, 27 e 29 são de humor ácido/político pesado: bons para engajamento orgânico, evite impulsionar.
+- Dia 01 (guia de amigo secreto) e dia 07 (kit da ceia) são os melhores para impulsionar no período de Natal.
+- Posts avulsos para impulsionar (tráfego pago): pasta anuncios.
+- Confira prazos de entrega para o Natal antes de postar os dias 01 e 06; as legendas não prometem data.
+- Cronograma refeito em 18/12/2026: os posts de Natal, Réveillon e volta ao trabalho ficaram nas datas; os demais foram remanejados.

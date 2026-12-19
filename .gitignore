@@ -1,3 +1,7 @@
 
 # Chaves e credenciais locais: nunca versionar
 keys.txt
+
+# Arquivos temporarios do gerador de posts
+.tmp/
+__pycache__/
