@@ -157,7 +157,7 @@ O backend passou a escutar em `::` (IPv6 + IPv4), porque a rede privada do Railw
 - [x] Push do backend para `main` (`314f305`, `b6c5ae8`); deploy ativo
 - [x] Frontend: `Dockerfile.railway` sem mounts + proxy `/api` (seção 4); deploy ativo
 - [x] Domínio público do frontend
-- [ ] `FRONTEND_URL=https://frontend-roupa-de-domingo-production.up.railway.app` no backend (3.4)
+- [ ] `FRONTEND_URL=https://roupadedomingo.com.br` no backend (3.4)
 - [ ] `PRINT_API_KEY` (3.1)
 - [ ] Admin (3.3)
 - [x] Webhook do Mercado Pago cadastrado no painel (Teste)
