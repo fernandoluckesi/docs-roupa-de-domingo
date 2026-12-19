@@ -88,13 +88,26 @@ def rounded(size, r, fill):
     return im
 
 
-def pill(text, fname, size, fg, bg, padx=28, pady=18):
+def pill(text, fname, size, fg, bg, padx=28, pady=18, arrow=False):
     f = font(fname, size)
-    w = int(f.getlength(text)) + 2 * padx
+    tw = int(f.getlength(text))
+    # Seta desenhada (as fontes da marca nao tem o caractere "→" e mostrariam um quadrado)
+    aw = int(size * 0.95) if arrow else 0
+    gap = int(size * 0.45) if arrow else 0
+    w = tw + gap + aw + 2 * padx
     asc, desc = f.getmetrics()
     h = asc + desc + 2 * pady - 6
     im = rounded((w, h), h // 2, bg)
-    ImageDraw.Draw(im).text((padx, pady - 4), text, font=f, fill=fg)
+    d = ImageDraw.Draw(im)
+    d.text((padx, pady - 4), text, font=f, fill=fg)
+    if arrow:
+        x0 = padx + tw + gap
+        cap = f.getbbox("A")
+        cy = pady - 4 + (cap[1] + cap[3]) / 2
+        th = max(4, int(size * 0.14))
+        head = size * 0.42
+        d.rectangle((x0, cy - th / 2, x0 + aw - head * 0.6, cy + th / 2), fill=fg)
+        d.polygon([(x0 + aw - head, cy - head * 0.85), (x0 + aw, cy), (x0 + aw - head, cy + head * 0.85)], fill=fg)
     return im
 
 
@@ -230,33 +243,44 @@ class Cta:
             im.putalpha(rounded((450, 450), 30, (255, 255, 255, 255)).getchannel("A"))
             thumbs.append(im)
         self.thumbs = thumbs
-        self.btn = pill("COMPRAR AGORA  →", "archivo-900.ttf", 52, INK, LIME + (255,), padx=56, pady=34)
+        self.btn = pill("COMPRAR AGORA", "archivo-900.ttf", 52, INK, LIME + (255,), padx=56, pady=34, arrow=True)
         self.url = text_block("roupadedomingo<em>.com.br</em>", "space-grotesk-700.ttf", 960, 40)
         self.sub = text_block("Camisetas • Moletons • Canecas", "space-grotesk-500.ttf", 960, 32, color=MUTE)
+        # Layout pelo tamanho do titulo: as fotos encolhem para o botao, o site e a linha de baixo
+        # ficarem abaixo delas, no fundo escuro, ate y=1760
+        self.y0 = 380 + self.title.height + 40
+        rows = (len(self.thumbs) + 1) // 2
+        below = 40 + self.btn.height + 30 + self.url.height + 18 + self.sub.height
+        self.ts = int(min(450, (1760 - self.y0 - below - (rows - 1) * 30) / rows))
+        self.gridh = rows * self.ts + (rows - 1) * 30
+        self.thumbs = [th.resize((self.ts, self.ts), Image.LANCZOS) for th in self.thumbs]
 
     def frame(self, t, dur):
         fr = BGIMG.copy()
         paste(fr, LOGO, (W - LOGO.width) / 2 + 10, 240, ease(t / 0.3))
         a = ease((t - 0.1) / 0.4)
         paste(fr, self.title, 60, 360 + (1 - a) * 60, a)
-        y0 = 380 + self.title.height + 40
+        y0, ts = self.y0, self.ts
         for i, th in enumerate(self.thumbs):
             b = back((t - 0.25 - i * 0.1) / 0.4)
             if b <= 0:
                 continue
             sc = max(0.01, b)
-            im = th.resize((max(1, int(450 * sc)), max(1, int(450 * sc))), Image.BILINEAR)
-            cx = 300 + (i % 2) * 480
-            cy = y0 + 225 + (i // 2) * 480
+            im = th.resize((max(1, int(ts * sc)), max(1, int(ts * sc))), Image.BILINEAR)
+            cx = W / 2 + (-(ts + 30) / 2 if i % 2 == 0 else (ts + 30) / 2)
+            cy = y0 + ts / 2 + (i // 2) * (ts + 30)
             paste(fr, im, cx - im.width / 2, cy - im.height / 2)
         pulse = 1 + 0.045 * math.sin(max(0, t - 0.9) * 2 * math.pi * 1.4) * (t > 0.9)
         b = back((t - 0.8) / 0.4)
         if b > 0:
             sc = max(0.01, b * pulse)
             im = self.btn.resize((max(1, int(self.btn.width * sc)), max(1, int(self.btn.height * sc))), Image.BILINEAR)
-            paste(fr, im, (W - im.width) / 2, 1450 + (self.btn.height - im.height) / 2)
-        paste(fr, self.url, 60, 1590, ease((t - 1.0) / 0.4))
-        paste(fr, self.sub, 60, 1650, ease((t - 1.1) / 0.4))
+        yb = y0 + self.gridh + 40
+        if b > 0:
+            paste(fr, im, (W - im.width) / 2, yb + (self.btn.height - im.height) / 2)
+        yu = yb + self.btn.height + 30
+        paste(fr, self.url, 60, yu, ease((t - 1.0) / 0.4))
+        paste(fr, self.sub, 60, yu + self.url.height + 18, ease((t - 1.1) / 0.4))
         return fr
 
 
