@@ -6,10 +6,10 @@ PRODUTO: Camiseta Dieta vai e dieta vem (feminina e masculina)
 ========================================================================
 
 IMAGENS:
-  01.png - camiseta dobrada (foto realista) (Camiseta: deita-vai-e-dieta-vem)
-  02.png - foto do produto (Camiseta: camiseta-deita-vai-e-dieta-vem-f-branca)
+  01.png - camiseta dobrada (foto realista) (Camiseta: dieta-vai-e-dieta-vem)
+  02.png - foto do produto (Camiseta: camiseta-dieta-vai-e-dieta-vem-f-branca)
   03.png - arte da estampa em tela cheia
-  04.png - foto do produto (Camiseta: camiseta-deita-vai-e-dieta-vem-m-preta)
+  04.png - foto do produto (Camiseta: camiseta-dieta-vai-e-dieta-vem-m-preta)
   05.png - fechamento com CTA
 
 LEGENDA (copiar a partir da linha abaixo):

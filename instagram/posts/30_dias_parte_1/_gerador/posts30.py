@@ -108,14 +108,14 @@ Marca quem está precisando de um guarda-chuva emocional. 👇
 
 #domingo #fimdemes #vidaadulta """ + TAGS),
 # ------------------------------------------------------------------ 04
-dict(dia=4, data="2026-12-21", slug="deita-vai-e-dieta-vem", formato="Carrossel",
+dict(dia=4, data="2026-12-21", slug="dieta-vai-e-dieta-vem", formato="Carrossel",
      chip="PRÉ-CEIA, PÓS-DIETA",
      produto="Camiseta Dieta vai e dieta vem (feminina e masculina)",
-     slides=[D("deita-vai-e-dieta-vem"),
-             F("camiseta-deita-vai-e-dieta-vem-f-branca", CAM),
-             A("camisetas-e-oversized", "deita-vai-e-dieta-vem", "clara"),
-             F("camiseta-deita-vai-e-dieta-vem-m-preta", CAM),
-             CTA("A dieta começa<br><em>segunda. De 2027.</em>", ["camiseta-deita-vai-e-dieta-vem-f-preta", "camiseta-deita-vai-e-dieta-vem-m-branca"])],
+     slides=[D("dieta-vai-e-dieta-vem"),
+             F("camiseta-dieta-vai-e-dieta-vem-f-branca", CAM),
+             A("camisetas-e-oversized", "dieta-vai-e-dieta-vem", "clara"),
+             F("camiseta-dieta-vai-e-dieta-vem-m-preta", CAM),
+             CTA("A dieta começa<br><em>segunda. De 2027.</em>", ["camiseta-dieta-vai-e-dieta-vem-f-preta", "camiseta-dieta-vai-e-dieta-vem-m-branca"])],
      legenda="""Status da dieta em dezembro: 🥗➡️🥐➡️🍗➡️🍰
 
 Dieta vai e dieta vem. Já comi salada, mas prefiro um pastelzinho de Belém.
