@@ -152,7 +152,7 @@ backoffice. O roteiro completo de testes (recusas, Pix, boleto, webhook e estorn
 1. No painel do Mercado Pago, complete a **homologação** da aplicação (dados da
    empresa, política de privacidade, testes obrigatórios). Sem isso as
    credenciais de produção não liberam.
-2. Troque no `.env` do ambiente real (Railway — ver `docs/RAILWAY.md`):
+2. Troque no `.env` do ambiente real (Railway — ver `docs/stepByStep/RAILWAY.md`):
 
 ```env
 PAYMENT_DRIVER=mercadopago
@@ -229,7 +229,7 @@ recriado após editar o `.env`.
 - [Checkout Pro — Mercado Pago Developers](https://www.mercadopago.com.br/developers/pt/docs/checkout-pro/landing)
 - [Notificações Webhooks](https://www.mercadopago.com.br/developers/pt/docs/your-integrations/notifications/webhooks)
 - [Cartões de teste](https://www.mercadopago.com.br/developers/pt/docs/checkout-pro/additional-content/your-integrations/test/cards)
-- Documentação interna: [`MERCADO-PAGO.md`](./MERCADO-PAGO.md), [`TESTES-MERCADO-PAGO.md`](./TESTES-MERCADO-PAGO.md) (roteiro de testes manuais) e [`../COMO-RODAR.md`](../COMO-RODAR.md)
+- Documentação interna: [`MERCADO-PAGO.md`](./MERCADO-PAGO.md), [`TESTES-MERCADO-PAGO.md`](./TESTES-MERCADO-PAGO.md) (roteiro de testes manuais) e [`../stepByStep/COMO-RODAR.md`](../stepByStep/COMO-RODAR.md)
 
 > Trechos da documentação pública do Mercado Pago foram reescritos para adequação
 > às restrições de licenciamento de conteúdo.

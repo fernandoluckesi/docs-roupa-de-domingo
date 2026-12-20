@@ -36,7 +36,7 @@ Regras:
   - etiqueta de endereço 10×15 cm (térmica) ou A4 com 4 por folha, com o código de barras do CEP e do rastreio;
   - Declaração de Conteúdo dos Correios, para quem envia sem nota fiscal;
   - romaneio de conferência.
-- **Análise:** relatórios no formato do Google Analytics com os dados da própria loja (visitas, QR Code, redes sociais, tempo nas páginas, caminhos, cidades, funil de compra). Ver [ANALISE-DE-ACESSOS.md](ANALISE-DE-ACESSOS.md).
+- **Análise:** relatórios no formato do Google Analytics com os dados da própria loja (visitas, QR Code, redes sociais, tempo nas páginas, caminhos, cidades, funil de compra). Ver [ANALISE-DE-ACESSOS.md](../seo-e-analise/ANALISE-DE-ACESSOS.md).
 
 ## Etiquetas e Correios
 
@@ -51,7 +51,7 @@ Próximo passo opcional: contrato com os Correios e a API de pré-postagem (CWS)
 - A equipe fica na tabela **`admin_users`**, separada dos clientes (`users`): login próprio (`/api/admin/auth/login`), cookie próprio (`rd_admin_session`) e senha própria. Conta de cliente nunca abre o backoffice, e a sessão do backoffice não vale na loja.
 - Depois da senha, o login pede um código de 6 dígitos enviado ao e-mail do admin (Resend). Por isso o SMTP do backend precisa estar configurado.
 - Admins são criados pelo seed `seed:admin` do backend, que roda em todo deploy: com `ADMIN_EMAIL`, `ADMIN_NAME` e `ADMIN_INITIAL_PASSWORD` definidos, cria o admin se ele ainda não existir (a senha nunca fica no código). Depois do primeiro deploy, apague `ADMIN_INITIAL_PASSWORD`.
-- Toda chamada de admin fica na trilha de auditoria, inclusive as leituras, porque acessam dado pessoal. Os eventos da expedição estão em [AUDITORIA.md](AUDITORIA.md).
+- Toda chamada de admin fica na trilha de auditoria, inclusive as leituras, porque acessam dado pessoal. Os eventos da expedição estão em [AUDITORIA.md](../conformidade/AUDITORIA.md).
 
 ## API (backend)
 
@@ -65,4 +65,4 @@ Próximo passo opcional: contrato com os Correios e a API de pré-postagem (CWS)
 | `POST /api/admin/orders/labels` | dados das etiquetas e da declaração; marca como impressas |
 | `GET /api/admin/orders/production-list?stage=` | lista de produção por SKU |
 | `GET /api/admin/shipping/sender` | remetente configurado |
-| `GET /api/admin/analytics/*` | área Análise (Resumo, Tempo real, Aquisição, Engajamento, Caminhos, Monetização, Local e tecnologia). Ver [ANALISE-DE-ACESSOS.md](ANALISE-DE-ACESSOS.md) |
+| `GET /api/admin/analytics/*` | área Análise (Resumo, Tempo real, Aquisição, Engajamento, Caminhos, Monetização, Local e tecnologia). Ver [ANALISE-DE-ACESSOS.md](../seo-e-analise/ANALISE-DE-ACESSOS.md) |

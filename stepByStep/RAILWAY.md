@@ -60,7 +60,7 @@ Para cadastrá-las: serviço → **Variables** → **New Variable**, depois **De
 | --------------- | ---------- |
 | `PRINT_API_KEY` | O token privado que você criou em https://developers.printful.com/tokens (o mesmo do `.env` local). Para produção, o ideal é criar um token separado. |
 
-Depois do deploy, cadastre o webhook (seção 5 de [PRINTFUL-API.md](PRINTFUL-API.md)) com a URL
+Depois do deploy, cadastre o webhook (seção 5 de [PRINTFUL-API.md](../operacao/PRINTFUL-API.md)) com a URL
 `https://<domínio do frontend>/api/fulfillment/webhook/printful?secret=<valor de PRINT_WEBHOOK_SECRET>`.
 Para ver o valor: Variables → `PRINT_WEBHOOK_SECRET` → ícone de olho.
 
@@ -79,7 +79,7 @@ na Printful.
 | `MP_NOTIFICATION_URL` | `https://frontend-roupa-de-domingo-production.up.railway.app/api/payments/webhook` (opcional: o webhook já está cadastrado no painel) |
 | `MP_WEBHOOK_SECRET`   | **Assinatura secreta** do painel → Configuração de webhooks (botão de olho). Valida o header `x-signature` |
 
-Detalhes em [payment/MERCADO-PAGO.md](payment/MERCADO-PAGO.md). Enquanto `MP_ACCESS_TOKEN` estiver vazio, o checkout fica
+Detalhes em [payment/MERCADO-PAGO.md](../payment/MERCADO-PAGO.md). Enquanto `MP_ACCESS_TOKEN` estiver vazio, o checkout fica
 simulado: qualquer um aprova o próprio pedido. **Não abra a loja ao público nesse estado.**
 
 ### 3.3 Usuário admin

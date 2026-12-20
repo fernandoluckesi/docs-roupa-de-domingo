@@ -58,7 +58,7 @@ pagamento (a única exceção é o estorno, que sempre marca `REFUNDED`).
 
 ### A. Local, modo simulado
 
-1. Suba o projeto (veja `../COMO-RODAR.md`) com `PAYMENT_DRIVER=mock`.
+1. Suba o projeto (veja `../stepByStep/COMO-RODAR.md`) com `PAYMENT_DRIVER=mock`.
 2. Confira: `curl http://localhost:3333/api/payments/config` deve responder `"driver": "mock"`.
 3. Faça uma compra em http://localhost:5273. Em vez do Mercado Pago, abre a tela
    `/pagamento/simulado/RD-XXXXXX`, com botões para aprovar, recusar ou deixar pendente.

@@ -1,4 +1,4 @@
-> **Descontinuado em 09/11/2026.** A integração com a Printful foi removida: a loja produz, embala e posta pelos Correios. Operação atual em [BACKOFFICE.md](BACKOFFICE.md). Este documento fica só como histórico.
+> **Descontinuado em 09/11/2026.** A integração com a Printful foi removida: a loja produz, embala e posta pelos Correios. Operação atual em [BACKOFFICE.md](./BACKOFFICE.md). Este documento fica só como histórico.
 
 # Dropshipping de estamparia
 
@@ -53,7 +53,7 @@ interface PrintOrderResult {
 }
 ```
 
-Drivers são escolhidos por `PRINT_PROVIDER`: `mock` (padrão), `printful` (real, ver [PRINTFUL-API.md](PRINTFUL-API.md)) ou `http` (genérico).
+Drivers são escolhidos por `PRINT_PROVIDER`: `mock` (padrão), `printful` (real, ver [PRINTFUL-API.md](./PRINTFUL-API.md)) ou `http` (genérico).
 
 ## Driver mock
 
@@ -101,7 +101,7 @@ Frete grátis acima de `FREE_SHIPPING_THRESHOLD_CENTS` (padrão R$ 500,00) ou co
 
 ## Trocar por um provider real
 
-> Provider escolhido: **Printful**. Veja [PRINTFUL-API.md](PRINTFUL-API.md) (loja, IDs, chamadas e driver).
+> Provider escolhido: **Printful**. Veja [PRINTFUL-API.md](./PRINTFUL-API.md) (loja, IDs, chamadas e driver).
 
 1. Criar `providers/<nome>-print.provider.ts` implementando `PrintProvider`.
 2. Registrar no `FulfillmentModule` (factory por `PRINT_PROVIDER`).

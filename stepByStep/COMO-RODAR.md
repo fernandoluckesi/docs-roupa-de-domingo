@@ -111,7 +111,7 @@ MP_NOTIFICATION_URL=https://SEU-ID.ngrok-free.app/api/payments/webhook
 4. `docker compose up -d --force-recreate backend`
 
 Agora o botão do checkout leva para a tela real do Mercado Pago. Use os
-[cartões de teste](./payment/TESTES-MERCADO-PAGO.md#3-dados-de-teste) com nome do
+[cartões de teste](../payment/TESTES-MERCADO-PAGO.md#3-dados-de-teste) com nome do
 titular `APRO` para aprovar.
 
 ## Rodar fora do Docker
