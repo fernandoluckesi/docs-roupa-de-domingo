@@ -137,7 +137,7 @@ def s_arte(s, p, i, n):
     k = min(maxw / aw, maxh / ah)
     w, h = int(aw * k), int(ah * k)
     return f"""<div style="position:absolute;inset:0;background:{bg}"></div>
-<div class="chip">A estampa, de perto</div>{LOGO}
+{LOGO}
 <img src="{furl(path)}" style="position:absolute;left:{(W-w)//2}px;top:{200 + (950-h)//2}px;width:{w}px;height:{h}px">
 <div style="position:absolute;left:56px;right:56px;bottom:56px;display:flex;justify-content:space-between;align-items:center;
 font:500 24px/1.3 Grotesk;color:{fg};opacity:.8"><span>Arte original da loja, a mesma impressa na peça.</span><span style="font-weight:700">roupadedomingo.com.br</span></div>"""
