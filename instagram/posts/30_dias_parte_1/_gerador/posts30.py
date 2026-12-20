@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Roteiro de 30 dias (18/12/2026 a 16/01/2027) - Roupa de Domingo.
+"""Roteiro de 30 dias (20/12/2026 a 18/01/2027) - Roupa de Domingo.
 
 Cada post = uma pasta dia-XX_AAAA-MM-DD_slug com os PNGs (1080x1350) e legenda.txt.
 Tipos de slide:
@@ -40,97 +40,60 @@ TAGS = "#roupadedomingo #camisetaengracada #humoracido #camisetacomfrase"
 
 POSTS = [
 # ------------------------------------------------------------------ 01
-dict(dia=1, data="2026-12-18", slug="guia-amigo-secreto-por-humor", formato="Carrossel",
-     chip="GUIA DE AMIGO SECRETO",
-     produto="Guia de presentes por tipo de humor (vários produtos)",
-     slides=[CAPA("Guia de amigo secreto<br>por <em>tipo de pessoa</em>",
-                  ["camiseta-na-minha-maquina-funciona-m-preta", "caneca-criticar-e-facil-branca",
-                   "oversized-evite-acidentes-faca-de-proposito", "moletom-gola-careca-hoje-eu-so-existo-m-cinza"],
-                  "Porque meia e sabonete ninguém aguenta mais."),
-             F("camiseta-na-minha-maquina-funciona-m-preta", CAM, zoom=1.0) | dict(label="TIROU O DEV"),
-             F("caneca-criticar-e-facil-branca", CAN) | dict(label="TIROU O CHEFE"),
-             F("oversized-evite-acidentes-faca-de-proposito", OVS) | dict(label="TIROU O CAÓTICO"),
-             F("moletom-gola-careca-hoje-eu-so-existo-m-cinza", MGC) | dict(label="TIROU A CANSADA"),
-             F("caneca-te-ouvi-so-nao-escutei-branca", CAN) | dict(label="TIROU O DO ÁUDIO DE 4 MIN"),
-             CTA("Presente que fala<br><em>por você.</em>", ["caneca-te-ouvi-so-nao-escutei-branca", "oversized-evite-acidentes-faca-de-proposito"],
-                 "Confira o prazo de entrega para o seu CEP no site. Link na bio.")],
-     legenda="""Tirou alguém no amigo secreto e não faz ideia do que dar? 🎁
+dict(dia=1, data="2026-12-20", slug="mais-inutil-que-feriado-no-domingo", formato="Carrossel",
+     chip="HOJE É DOMINGO",
+     produto="Mais inútil que feriado no domingo (camiseta, oversized, caneca)",
+     slides=[D("mais-inutil-que-feriado-no-domingo"),
+             F("camiseta-mais-inutil-que-feriado-no-domingo-m-preta", CAM),
+             A("camisetas-e-oversized", "mais-inutil-que-feriado-no-domingo", "escura"),
+             F("oversized-mais-inutil-que-feriado-no-domingo", OVS),
+             F("caneca-mais-inutil-que-feriado-no-domingo-branca", CAN),
+             CTA("Inútil, sim.<br><em>Mas bem vestido.</em>", ["camiseta-mais-inutil-que-feriado-no-domingo-f-branca", "caneca-mais-inutil-que-feriado-no-domingo-preta"])],
+     legenda="""Existe coisa mais triste que feriado que cai no domingo? 📅
 
-Montamos um guia científico (zero ciência) por tipo de pessoa:
+Existe: aquele colega que só aparece na reunião pra dizer "concordo com o que foi dito".
 
-💻 O dev → Camiseta Na minha máquina funciona
-🧐 O chefe → Caneca Criticar é fácil, quero ver fazer pior
-💥 O caótico → Camiseta oversized Evite acidentes, faça de propósito
-😮‍💨 A cansada → Moletom Hoje eu só existo
-🎧 O do áudio de 4 minutos → Caneca Te ouvi. Só não escutei
+Mais inútil que feriado no domingo. Serve pra:
+• O cunhado que "ajuda" na mudança segurando a porta
+• O botão de fechar a porta do elevador
+• Você, hoje, das 9h às 22h (e com todo o direito)
 
-👉 Arrasta e salva o post pra não esquecer. 📌
+👉 Arrasta: camiseta, oversized e caneca.
 
-Manda pro grupo do amigo secreto como "sugestão". Todo mundo vai entender a indireta.
+Marca aquela pessoa. Ela nem vai se dar ao trabalho de responder. 👇
 
-🛒 Link na bio. Confira o prazo de entrega para o seu CEP antes de fechar o pedido.
+🛒 Link na bio.
 
-#amigosecreto #presentedenatal #ideiasdepresente #natal """ + TAGS),
+#domingo #feriado #preguica """ + TAGS),
 # ------------------------------------------------------------------ 02
-dict(dia=2, data="2026-12-19", slug="alzheimer-toda-festa-e-surpresa", formato="Foto única",
-     chip="TEMPORADA DE CONFRATERNIZAÇÃO",
-     produto="Caneca Pra quem tem Alzheimer toda festa é surpresa (branca)",
-     slides=[F("caneca-pra-quem-tem-alzheimer-toda-festa-e-surpresa-branca", CAN)],
-     legenda="""Dezembro: 14 confraternizações, 3 amigos secretos e 1 fígado. 🎉
-
-Pra quem tem Alzheimer, toda festa é surpresa. Pra quem não tem, toda festa é a mesma: o tio contando a mesma piada, a prima perguntando do namoro e você fingindo que é a primeira vez que ouve.
-
-A caneca pra tomar o café da manhã seguinte e esquecer tudo de propósito. ☕
-
-Comenta 🎉 se você já tem mais festa marcada do que dia no calendário.
-
-🛒 Link na bio.
-
-#confraternizacao #fimdeano #caneca #canecaengracada """ + TAGS),
-# ------------------------------------------------------------------ 03
-dict(dia=3, data="2026-12-20", slug="quando-chove-merda-nunca-e-garoa", formato="Foto única",
-     chip="PREVISÃO DO TEMPO: ÁCIDA",
-     produto="Camiseta Quando chove merda nunca é garoa (preta)",
-     slides=[F("camiseta-quando-chove-merda-nunca-e-garoa-m-preta", CAM)],
-     legenda="""Previsão para a semana:
-☀️ Segunda: boleto
-🌧️ Terça: boleto
-⛈️ Quarta: o 13º que já foi
-🌪️ Quinta: amigo secreto de R$ 50 que custou R$ 120
-
-Quando chove merda, nunca é garoa. É temporal com granizo e alerta da Defesa Civil.
-
-Pelo menos você enfrenta a tempestade vestido com honestidade. ☔
-
-Marca quem está precisando de um guarda-chuva emocional. 👇
-
-🛒 Link na bio.
-
-#domingo #fimdemes #vidaadulta """ + TAGS),
-# ------------------------------------------------------------------ 04
-dict(dia=4, data="2026-12-21", slug="dieta-vai-e-dieta-vem", formato="Carrossel",
-     chip="PRÉ-CEIA, PÓS-DIETA",
+dict(dia=2, data="2026-12-21", slug="dieta-vai-e-dieta-vem", formato="Carrossel",
+     chip="SEGUNDA-FEIRA, DIA DE DIETA",
      produto="Camiseta Dieta vai e dieta vem (feminina e masculina)",
      slides=[D("dieta-vai-e-dieta-vem"),
              F("camiseta-dieta-vai-e-dieta-vem-f-branca", CAM),
              A("camisetas-e-oversized", "dieta-vai-e-dieta-vem", "clara"),
              F("camiseta-dieta-vai-e-dieta-vem-m-preta", CAM),
-             CTA("A dieta começa<br><em>segunda. De 2027.</em>", ["camiseta-dieta-vai-e-dieta-vem-f-preta", "camiseta-dieta-vai-e-dieta-vem-m-branca"])],
-     legenda="""Status da dieta em dezembro: 🥗➡️🥐➡️🍗➡️🍰
+             CTA("A dieta começa<br><em>segunda. A outra.</em>", ["camiseta-dieta-vai-e-dieta-vem-f-preta", "camiseta-dieta-vai-e-dieta-vem-m-branca"])],
+     legenda="""Cronograma oficial da dieta: 🥗
+
+08h: salada de fruta
+12h: salada de verdade
+15h: "só um cafezinho"
+15h04: pastel de Belém
 
 Dieta vai e dieta vem. Já comi salada, mas prefiro um pastelzinho de Belém.
 
-A gente não vai julgar ninguém. Faltam 4 dias pro Natal e a única coisa que está fechando nesse mês é o zíper da calça (com dificuldade).
+Hoje é segunda, dia mundial de começar a dieta. Terça é o dia mundial de explicar por que não deu.
 
-👉 Arrasta: tem versão feminina, masculina, preta e branca. Igual às opções de sobremesa: todas.
+👉 Arrasta: tem versão feminina, masculina, preta e branca. Aqui pode repetir.
 
-Marca quem prometeu começar a dieta em janeiro (de 2019). 👇
+Marca quem começa a dieta toda segunda (desde 2019). 👇
 
 🛒 Link na bio.
 
-#dieta #natal #ceiadenatal #comida """ + TAGS),
-# ------------------------------------------------------------------ 05
-dict(dia=5, data="2026-12-22", slug="bem-no-ano-do-meu-aniversario", formato="Foto única",
+#dieta #segundafeira #comida #pasteldebelem """ + TAGS),
+# ------------------------------------------------------------------ 03
+dict(dia=3, data="2026-12-22", slug="bem-no-ano-do-meu-aniversario", formato="Foto única",
      chip="RETROSPECTIVA 2026",
      produto="Caneca Bem no ano do meu aniversário (branca)",
      slides=[F("caneca-bem-no-ano-do-meu-aniversario-branca", CAN)],
@@ -140,108 +103,123 @@ O chuveiro queimou. O celular caiu na privada. O aluguel subiu. O crush casou.
 
 E tudo isso, coincidentemente, bem no ano do seu aniversário. Que azar, né? Pena que acontece todo ano.
 
-A caneca é o presente perfeito pra quem faz aniversário em dezembro e ganha "um presente só, que vale pelos dois". ☕
+A caneca pra tomar café enquanto você faz a lista do que mais deu errado. ☕
 
-Marca o aniversariante de dezembro mais injustiçado que você conhece. 👇
+Marca o amigo que tem história ruim pra contar todo ano (bem no ano do aniversário dele). 👇
 
 🛒 Link na bio.
 
 #aniversario #retrospectiva2026 #caneca """ + TAGS),
-# ------------------------------------------------------------------ 06
-dict(dia=6, data="2026-12-23", slug="te-ouvi-so-nao-escutei-ceia", formato="Carrossel",
-     chip="TREINO PARA A CEIA",
+# ------------------------------------------------------------------ 04
+dict(dia=4, data="2026-12-23", slug="te-ouvi-so-nao-escutei", formato="Carrossel",
+     chip="ÁUDIO DE 4 MINUTOS",
      produto="Te ouvi. Só não escutei (camiseta, caneca)",
      slides=[D("te-ouvi-so-nao-escutei"),
              F("camiseta-te-ouvi-so-nao-escutei-m-preta", CAM),
              A("camisetas-e-oversized", "te-ouvi-so-nao-escutei", "escura"),
              F("caneca-te-ouvi-so-nao-escutei-branca", CAN),
-             CTA("Kit ceia:<br><em>ouvido seletivo.</em>", ["camiseta-te-ouvi-so-nao-escutei-f-preta", "caneca-te-ouvi-so-nao-escutei-preta"])],
-     legenda="""Treino oficial para amanhã à noite. 🎄
+             CTA("Ouvido seletivo.<br><em>Agora em algodão.</em>", ["camiseta-te-ouvi-so-nao-escutei-f-preta", "caneca-te-ouvi-so-nao-escutei-preta"])],
+     legenda="""Você recebeu um áudio de 4 minutos e 37 segundos. 🎧
 
-"E os namoradinhos?"
-"Engordou, hein!"
-"Quando vai arrumar um emprego de verdade?"
+Começa com "então..." e tem 40 segundos de vento.
 
-Resposta universal: te ouvi. Só não escutei. 🙂
+Você: ouviu em 2x, lavou a louça, pensou na vida, respondeu "kkkk verdade".
 
-Nossa frase mais vendida em camiseta e caneca, pra você sobreviver à ceia com elegância e zero paciência.
+Te ouvi. Só não escutei. 🙂
+
+Vale também pra reunião que podia ser e-mail, pra história que você já ouviu 6 vezes e pro "a gente precisa conversar".
 
 👉 Arrasta: camiseta e caneca.
 
-Salva pra mostrar pra família amanhã quando perguntarem do namoro. 📌
+Manda pra quem só se comunica por podcast. Sem legenda, a pessoa vai entender. 👇
 
 🛒 Link na bio.
 
-#natal #ceiadenatal #familia #sarcasmo """ + TAGS),
+#audiodewhatsapp #whatsapp #sarcasmo """ + TAGS),
+# ------------------------------------------------------------------ 05
+dict(dia=5, data="2026-12-24", slug="socialmente-indisponivel", formato="Carrossel",
+     chip="STATUS: OFFLINE",
+     produto="Moletom gola careca Socialmente indisponível (cinza, preto e branco)",
+     slides=[F("moletom-gola-careca-socialmente-indisponivel-m-cinza", MGC),
+             A("moletons", "socialmente-indisponivel", "clara"),
+             F("moletom-gola-careca-socialmente-indisponivel-m-preta", MGC),
+             F("moletom-gola-careca-socialmente-indisponivel-m-branca", MGC),
+             CTA("Visto por último:<br><em>não interessa.</em>", ["moletom-gola-careca-socialmente-indisponivel-m-preta", "moletom-gola-careca-socialmente-indisponivel-m-cinza"])],
+     legenda="""Carimbado, protocolado e sem previsão de retorno. 🔴
+
+Socialmente indisponível.
+
+Não é grosseria, é comunicação clara:
+"Bora marcar?" → Indisponível.
+"Vai ter só gente legal" → Indisponível.
+"Passa aqui rapidinho" → Duplamente indisponível.
+
+O moletom faz o trabalho de dizer não, e você nem precisa inventar dor de cabeça.
+
+👉 Arrasta: cinza, preto e branco. O carimbo é o mesmo em todos.
+
+Marca o amigo que confirma presença e some. Ele não vai responder, mas marca. 👇
+
+🛒 Link na bio.
+
+#introvertido #antissocial #moletom #ficaemcasa """ + TAGS),
+# ------------------------------------------------------------------ 06
+dict(dia=6, data="2026-12-25", slug="se-eu-gostasse-de-mimimi", formato="Carrossel",
+     chip="ZONA LIVRE DE MIMIMI",
+     produto="Se eu gostasse de mimimi eu comprava um gato gago (camiseta, oversized, caneca)",
+     slides=[D("se-eu-gostasse-de-mimimi"),
+             F("camiseta-se-eu-gostasse-de-mimimi-m-preta", CAM),
+             A("camisetas-e-oversized", "se-eu-gostasse-de-mimimi", "escura"),
+             F("oversized-se-eu-gostasse-de-mimimi", OVS),
+             F("caneca-se-eu-gostasse-de-mimimi-branca", CAN),
+             CTA("Reclamação?<br><em>Fale com o gato.</em>", ["camiseta-se-eu-gostasse-de-mimimi-f-branca", "caneca-se-eu-gostasse-de-mimimi-preta"])],
+     legenda="""Se eu gostasse de mimimi, eu comprava um gato gago. 🐱
+
+Mi... mi... miau.
+
+Para usar quando alguém:
+• Reclamar do ar-condicionado (dos dois lados)
+• Mandar "nada não, deixa" e esperar você insistir
+• Escrever "ok." com ponto final
+
+Nosso site tem até um gato gago na entrada. Vai lá conferir se você passa no teste.
+
+👉 Arrasta: camiseta, oversized e caneca.
+
+Marca o dono do mimimi. Se ele reclamar da marcação, está confirmado. 👇
+
+🛒 Link na bio.
+
+#mimimi #gato #sarcasmo """ + TAGS),
 # ------------------------------------------------------------------ 07
-dict(dia=7, data="2026-12-24", slug="kit-sobrevivencia-da-ceia", formato="Carrossel",
-     chip="VÉSPERA DE NATAL",
-     produto="Kit sobrevivência da ceia (vários produtos)",
-     slides=[CAPA("Kit sobrevivência<br>da <em>ceia de Natal</em>",
-                  ["camiseta-voto-e-secreto-opiniao-nao-m-preta", "camiseta-paciencia-coice-de-porco-m-preta",
-                   "camiseta-sou-gordo-e-nao-nego-m-preta", "caneca-aceita-que-doi-menos-branca"],
-                  "Um item para cada parente."),
-             F("camiseta-voto-e-secreto-opiniao-nao-m-preta", CAM, "R$ 89,90") | dict(label="PARA O TIO DO PAVÊ POLÍTICO"),
-             F("camiseta-paciencia-coice-de-porco-m-preta", CAM) | dict(label="PARA QUEM LAVA A LOUÇA"),
-             F("camiseta-sou-gordo-e-nao-nego-m-preta", CAM) | dict(label="PARA QUEM REPETE O PERU"),
-             F("caneca-aceita-que-doi-menos-branca", CAN, "R$ 69,90") | dict(label="PARA QUEM PERDEU O AMIGO SECRETO"),
-             CTA("Feliz Natal.<br><em>Ou quase.</em>", ["camiseta-paciencia-coice-de-porco-m-preta", "caneca-aceita-que-doi-menos-branca"])],
-     legenda="""Feliz véspera de Natal! 🎄 Ou, como a gente chama: o maior teste de paciência do ano.
+dict(dia=7, data="2026-12-26", slug="mais-perdido-que-azeitona-na-boca-de-banguelo", formato="Carrossel",
+     chip="SÁBADO SEM GPS",
+     produto="Mais perdido que azeitona na boca de banguelo (camiseta, oversized, caneca)",
+     slides=[D("mais-perdido-que-azeitona-na-boca-de-banguelo"),
+             F("camiseta-mais-perdido-que-azeitona-na-boca-de-banguelo-m-preta", CAM),
+             A("camisetas-e-oversized", "mais-perdido-que-azeitona-na-boca-de-banguelo", "escura"),
+             F("oversized-mais-perdido-que-azeitona-na-boca-de-banguelo", OVS),
+             F("caneca-mais-perdido-que-azeitona-na-boca-de-banguelo-branca", CAN),
+             CTA("Perdido, sim.<br><em>Com estilo.</em>", ["camiseta-mais-perdido-que-azeitona-na-boca-de-banguelo-f-branca", "caneca-mais-perdido-que-azeitona-na-boca-de-banguelo-preta"])],
+     legenda="""Recalculando a rota. 📍
 
-Kit sobrevivência da ceia:
-🗳️ Pro tio que vai falar de política → Meu voto é secreto. Minha opinião não.
-🐷 Pra quem vai lavar a louça → Minha paciência está mais curta que coice de porco.
-🍗 Pra quem vai repetir o peru 3x → Sou gordo e não nego.
-🎁 Pra quem ganhou meia no amigo secreto → Aceita que dói menos (dói igual).
+Mais perdido que azeitona na boca de banguelo: roda, roda, roda e não chega a lugar nenhum.
 
-👉 Arrasta e escolhe o seu personagem.
+Você vai se identificar se já:
+• Entrou num cômodo e esqueceu o motivo
+• Acenou pra quem não estava acenando pra você
+• Disse "deixa comigo" sem ter entendido nada
 
-Marca o parente que é o slide 2. Todo mundo tem um. 👇
+👉 Arrasta: camiseta, oversized e caneca. Dessa vez o caminho é só pro lado.
 
-Feliz Natal da Roupa de Domingo. Que a sua ceia seja farta e as perguntas sejam poucas. ❤️
+Marca o amigo que se perde até com o GPS ligado. 👇
 
 🛒 Link na bio.
 
-#natal #ceiadenatal #feliznatal #familia """ + TAGS),
+#perdido #sabado #memes """ + TAGS),
 # ------------------------------------------------------------------ 08
-dict(dia=8, data="2026-12-25", slug="sou-gordo-e-nao-nego", formato="Foto única",
-     chip="FELIZ NATAL (E FARTO)",
-     produto="Camiseta Sou gordo e não nego (preta)",
-     slides=[F("camiseta-sou-gordo-e-nao-nego-m-preta", CAM)],
-     legenda="""25 de dezembro. Café da manhã: resto da ceia. Almoço: resto da ceia. Jantar: adivinha. 🍗
-
-Sou gordo e não nego. Como o quanto eu puder.
-
-Natal não é dia de culpa, é dia de pavê, chester requentado e farofa às 10 da manhã direto do pote.
-
-Feliz Natal pra você que está lendo isso deitado e com a mão dentro da travessa. 🎄
-
-Comenta qual sobra da ceia é a melhor no dia seguinte. 👇
-
-🛒 Link na bio (abre amanhã, hoje é dia de comer).
-
-#natal #feliznatal #comida #restodaceia """ + TAGS),
-# ------------------------------------------------------------------ 09
-dict(dia=9, data="2026-12-26", slug="sou-gordo-mas-posso-emagrecer", formato="Foto única",
-     chip="HUMOR ÁCIDO: RESSACA DE NATAL",
-     produto="Camiseta Sou gordo mas posso emagrecer (preta)",
-     slides=[F("camiseta-sou-gordo-mas-posso-emagrecer-m-preta", CAM)],
-     legenda="""Sou gordo, mas posso emagrecer. E você, que é feio, pode engordar... 😶
-
-Pronto, a gente falou. Agora é com você.
-
-Pra usar depois que a tia comentar "nossa, você engordou, hein" na ceia. Resposta pronta, estampada e sem direito a réplica.
-
-⚠️ Humor ácido. Use com moderação. Ou não, a gente não manda em você.
-
-Marca quem merece essa resposta (de forma carinhosa, a gente espera). 👇
-
-🛒 Link na bio.
-
-#humoracido #pósnatal #resposta #sarcasmo #roupadedomingo #camisetaengracada #camisetacomfrase"""),
-# ------------------------------------------------------------------ 10
-dict(dia=10, data="2026-12-27", slug="hoje-eu-so-existo-entre-festas", formato="Carrossel",
-     chip="O LIMBO ENTRE NATAL E ANO NOVO",
+dict(dia=8, data="2026-12-27", slug="hoje-eu-so-existo-ultima-semana-do-ano", formato="Carrossel",
+     chip="O LIMBO DO FIM DE DEZEMBRO",
      produto="Hoje eu só existo (oversized, moletom gola careca, camiseta)",
      slides=[D("hoje-eu-so-existo"),
              F("oversized-hoje-eu-so-existo", OVS),
@@ -249,7 +227,7 @@ dict(dia=10, data="2026-12-27", slug="hoje-eu-so-existo-entre-festas", formato="
              F("moletom-gola-careca-hoje-eu-so-existo-m-preta", MGC),
              F("camiseta-hoje-eu-so-existo-f-branca", CAM),
              CTA("Que dia é hoje?<br><em>Ninguém sabe.</em>", ["oversized-hoje-eu-so-existo", "moletom-gola-careca-hoje-eu-so-existo-m-preta"])],
-     legenda="""Bem-vindo ao limbo entre o Natal e o Ano Novo. 🫠
+     legenda="""Bem-vindo ao limbo da última semana do ano. 🫠
 
 Que dia é hoje? Ninguém sabe.
 Tem que trabalhar? Talvez.
@@ -264,9 +242,9 @@ Comenta "EXISTO" se você também não sabe que dia é hoje. 👇
 
 🛒 Link na bio.
 
-#entrefestas #ferias #preguica #mood """ + TAGS),
-# ------------------------------------------------------------------ 11
-dict(dia=11, data="2026-12-28", slug="diferenca-de-um-soco-e-um-aluno-de-federal", formato="Foto única",
+#ultimasemanadoano #ferias #preguica #mood """ + TAGS),
+# ------------------------------------------------------------------ 09
+dict(dia=9, data="2026-12-28", slug="diferenca-de-um-soco-e-um-aluno-de-federal", formato="Foto única",
      chip="HUMOR POLÍTICO (CUIDADO, PEGA)",
      produto="Camiseta Qual a diferença de um soco e um aluno de federal? (preta)",
      slides=[F("camiseta-diferenca-de-um-soco-e-um-aluno-de-federal-m-preta", CAM)],
@@ -283,8 +261,8 @@ Pra usar no churrasco de fim de ano e descobrir rapidinho quem da família não 
 🛒 Link na bio.
 
 #humorpolitico #federal #universidade #piada """ + TAGS),
-# ------------------------------------------------------------------ 12
-dict(dia=12, data="2026-12-29", slug="nunca-uma-melhoria-retrospectiva", formato="Carrossel",
+# ------------------------------------------------------------------ 10
+dict(dia=10, data="2026-12-29", slug="nunca-uma-melhoria-retrospectiva", formato="Carrossel",
      chip="RETROSPECTIVA 2026",
      produto="Nunca uma melhoria. Sempre uma piora (camiseta, caneca)",
      slides=[D("nunca-uma-melhoria"),
@@ -308,8 +286,8 @@ Comenta com um emoji como foi o seu 2026. A gente começa: 🫠
 🛒 Link na bio.
 
 #retrospectiva2026 #fimdeano #2026 #sarcasmo """ + TAGS),
-# ------------------------------------------------------------------ 13
-dict(dia=13, data="2026-12-30", slug="kkkkkkkkk-chorei", formato="Foto única",
+# ------------------------------------------------------------------ 11
+dict(dia=11, data="2026-12-30", slug="kkkkkkkkk-chorei", formato="Foto única",
      chip="REAÇÃO OFICIAL A 2026",
      produto="Camiseta KKKKKKKKK KKKKKKKKK (chorei) (branca)",
      slides=[F("camiseta-kkkkkkkkk-chorei-m-branca", CAM, "R$ 89,90")],
@@ -319,15 +297,15 @@ KKKKKKKKK KKKKKKKKK (chorei) 😂😭
 
 Não dá pra saber se é riso ou choro. Igual o seu extrato bancário de dezembro.
 
-A camiseta que responde por você em qualquer situação: piada ruim, boleto, resultado do amigo secreto, e-mail do chefe às 23h.
+A camiseta que responde por você em qualquer situação: piada ruim, boleto, resultado do jogo, e-mail do chefe às 23h.
 
 Comenta só "KKKKKK" se você entendeu tudo. 👇
 
 🛒 Link na bio.
 
 #kkkk #meme #fimdeano #rir """ + TAGS),
-# ------------------------------------------------------------------ 14
-dict(dia=14, data="2026-12-31", slug="metas-para-2027-evite-acidentes", formato="Carrossel",
+# ------------------------------------------------------------------ 12
+dict(dia=12, data="2026-12-31", slug="metas-para-2027-evite-acidentes", formato="Carrossel",
      chip="RÉVEILLON: METAS PARA 2027",
      produto="Evite acidentes. Faça de propósito (camiseta, oversized, caneca)",
      slides=[D("evite-acidentes-faca-de-proposito"),
@@ -354,11 +332,14 @@ Feliz Ano Novo da Roupa de Domingo! 🍾
 🛒 Link na bio.
 
 #reveillon #anonovo #2027 #metas """ + TAGS),
-# ------------------------------------------------------------------ 15
-dict(dia=15, data="2027-01-01", slug="acordei-disposto-1-de-janeiro", formato="Foto única",
+# ------------------------------------------------------------------ 13
+dict(dia=13, data="2027-01-01", slug="acordei-disposto-1-de-janeiro", formato="Carrossel",
      chip="1º DE JANEIRO, 14H",
-     produto="Moletom gola careca Acordei disposto (cinza)",
-     slides=[F("moletom-gola-careca-acordei-disposto-m-cinza", MGC)],
+     produto="Moletom gola careca Acordei disposto (cinza e preto)",
+     slides=[F("moletom-gola-careca-acordei-disposto-m-cinza", MGC),
+             A("moletons", "acordei-disposto", "clara"),
+             F("moletom-gola-careca-acordei-disposto-m-preta", MGC),
+             CTA("Meta do dia:<br><em>voltar a dormir.</em>", ["moletom-gola-careca-acordei-disposto-m-cinza", "moletom-gola-careca-acordei-disposto-m-preta"])],
      legenda="""Feliz 2027! ✨
 
 Acordei disposto.
@@ -369,13 +350,15 @@ Primeiro dia do ano e a gente já está cumprindo todas as metas: hidratar (águ
 
 O moletom oficial de 1º de janeiro, das 14h em diante.
 
+👉 Arrasta sem pressa: cinza, preto e a arte de perto.
+
 Comenta 😴 se você ainda está na cama lendo isso.
 
 🛒 Link na bio (quando você levantar, sem pressa).
 
 #anonovo #2027 #primeirodoano #preguica """ + TAGS),
-# ------------------------------------------------------------------ 16
-dict(dia=16, data="2027-01-02", slug="e-de-cair-o-cu-da-bunda", formato="Foto única",
+# ------------------------------------------------------------------ 14
+dict(dia=14, data="2027-01-02", slug="e-de-cair-o-cu-da-bunda", formato="Foto única",
      chip="HUMOR ÁCIDO: FATURA DE JANEIRO",
      produto="Camiseta É de cair o cu da bunda (preta)",
      slides=[F("camiseta-e-de-cair-o-cu-da-bunda-m-preta", CAM)],
@@ -383,7 +366,7 @@ dict(dia=16, data="2027-01-02", slug="e-de-cair-o-cu-da-bunda", formato="Foto ú
 
 É de cair o cu da bunda.
 
-IPVA, IPTU, material escolar, os presentes que você "parcelou sem pensar" e aquele Uber das 4 da manhã no réveillon.
+IPVA, IPTU, material escolar, as compras que você "parcelou sem pensar" e aquele Uber das 4 da manhã no réveillon.
 
 Pelo menos agora você tem uma camiseta que expressa exatamente o seu sentimento sobre a vida financeira.
 
@@ -392,8 +375,8 @@ Marca quem vai precisar de um abraço quando abrir o app do banco. 👇
 🛒 Link na bio (sim, a gente sabe a ironia).
 
 #janeiro #fatura #boletos #vidaadulta """ + TAGS),
-# ------------------------------------------------------------------ 17
-dict(dia=17, data="2027-01-03", slug="nao-sou-airton-senna", formato="Foto única",
+# ------------------------------------------------------------------ 15
+dict(dia=15, data="2027-01-03", slug="nao-sou-airton-senna", formato="Foto única",
      chip="CANTADA DE VERÃO",
      produto="Camiseta Gata, não sou Airton Senna mas quero me acabar nas suas curvas (preta)",
      slides=[F("camiseta-nao-sou-airton-senna-m-preta", CAM)],
@@ -410,8 +393,8 @@ Marca aquele amigo que acha que essa cantada funciona. 👇
 🛒 Link na bio.
 
 #verao #praia #cantada #cantadaruim """ + TAGS),
-# ------------------------------------------------------------------ 18
-dict(dia=18, data="2027-01-04", slug="na-minha-maquina-funciona-volta-ao-trabalho", formato="Carrossel",
+# ------------------------------------------------------------------ 16
+dict(dia=16, data="2027-01-04", slug="na-minha-maquina-funciona-volta-ao-trabalho", formato="Carrossel",
      chip="VOLTA AO TRABALHO (INFELIZMENTE)",
      produto="Na minha máquina funciona (camiseta dobrada, oversized, camiseta) + caneca Te ouvi pra daily",
      slides=[D("na-minha-maquina-funciona"),
@@ -436,26 +419,33 @@ Marca o dev que fez deploy no dia 23/12 e sumiu. Ele sabe. 👇
 🛒 Link na bio.
 
 #programador #dev #devhumor #voltaaotrabalho """ + TAGS),
-# ------------------------------------------------------------------ 19
-dict(dia=19, data="2027-01-05", slug="diferenca-de-copyright-e-feminista", formato="Foto única",
-     chip="HUMOR ÁCIDO (NÍVEL: CANCELAMENTO)",
-     produto="Camiseta Qual a diferença de copyright e uma feminista? (preta)",
-     slides=[F("camiseta-diferenca-de-copyright-e-feminista-m-preta", CAM)],
-     legenda="""Qual a diferença de copyright e uma feminista? ©️
+# ------------------------------------------------------------------ 17
+dict(dia=17, data="2027-01-05", slug="piadas-politicas-as-vezes-elas-sao-eleitas", formato="Carrossel",
+     chip="HUMOR POLÍTICO: LANÇAMENTO",
+     produto="O problema das piadas políticas é que às vezes elas são eleitas (camiseta, moletom, caneca)",
+     slides=[D("piadas-politicas"),
+             F("camiseta-piadas-politicas-m-preta", CAM),
+             A("camisetas-e-oversized", "piadas-politicas", "escura"),
+             F("moletom-gola-careca-piadas-politicas-m-cinza", MGC),
+             F("caneca-piadas-politicas-branca", CAN),
+             CTA("A piada acaba.<br><em>O mandato não.</em>", ["camiseta-piadas-politicas-f-branca", "caneca-piadas-politicas-preta"])],
+     legenda="""Estampa nova na loja. 🗳️
 
-Copyright tem direitos.
+O problema das piadas políticas é que às vezes elas são eleitas.
 
-Antes de você digitar o textão: sim, é piada. Sim, a gente também tem a camiseta "Lugar de mulher é onde ela quiser". Aqui a gente debocha de todo mundo, sem exceção, porque igualdade é isso.
+E aí a piada dura 4 anos, com direito a verba de gabinete.
 
-Pra quem tem humor ácido e coragem de usar no almoço de domingo.
+De qual político a gente está falando? Do seu. Do outro também. A carapuça é tamanho único e serve em todos os partidos.
 
-⚠️ Humor ácido. Não recomendado para pessoas sem senso de humor (ou com advogado).
+👉 Arrasta: camiseta, moletom e caneca. Voto em três opções, e todas cumprem o que prometem.
+
+Comenta 🗳️ se você pensou em alguém. Sem citar nome, que o jurídico aqui é de domingo. 👇
 
 🛒 Link na bio.
 
-#humoracido #piadaacida #copyright #sarcasmo #roupadedomingo #camisetaengracada #camisetacomfrase"""),
-# ------------------------------------------------------------------ 20
-dict(dia=20, data="2027-01-06", slug="tao-feio-tao-feia-casal", formato="Carrossel",
+#humorpolitico #politica #piada #lancamento """ + TAGS),
+# ------------------------------------------------------------------ 18
+dict(dia=18, data="2027-01-06", slug="tao-feio-tao-feia-casal", formato="Carrossel",
      chip="HUMOR ÁCIDO: KIT CASAL",
      produto="Tão feio que a lágrima sai pelo ouvido + Tão feio que faz pipoca",
      slides=[F("camiseta-tao-feio-que-a-lagrima-sai-pelo-ouvido-m-preta", CAM) | dict(label="ELE"),
@@ -479,8 +469,8 @@ Marca o seu mozão e vê se ele(a) ainda fala com você amanhã. 👇
 🛒 Link na bio.
 
 #casal #humordecasal #humoracido #namorados #roupadedomingo #camisetaengracada #camisetacomfrase"""),
-# ------------------------------------------------------------------ 21
-dict(dia=21, data="2027-01-07", slug="lugar-de-mulher-e-onde-ela-quiser", formato="Foto única",
+# ------------------------------------------------------------------ 19
+dict(dia=19, data="2027-01-07", slug="lugar-de-mulher-e-onde-ela-quiser", formato="Foto única",
      chip="LACREI (OFICIALMENTE)",
      produto="Camiseta Lugar de mulher é... onde ela quiser (lacrei) (feminina, branca)",
      slides=[F("camiseta-lugar-de-mulher-e-onde-ela-quiser-f-branca", CAM)],
@@ -499,8 +489,8 @@ Marca a mulher que está onde ela quer (e não aceita opinião). 👇
 🛒 Link na bio.
 
 #lugardemulher #mulheres #lacrei """ + TAGS),
-# ------------------------------------------------------------------ 22
-dict(dia=22, data="2027-01-08", slug="voce-nao-devia-estar-aqui", formato="Foto única",
+# ------------------------------------------------------------------ 20
+dict(dia=20, data="2027-01-08", slug="voce-nao-devia-estar-aqui", formato="Foto única",
      chip="AVISO IMPORTANTE",
      produto="Camiseta Você não devia estar aqui (preta)",
      slides=[F("camiseta-voce-nao-devia-estar-aqui-m-preta", CAM, "R$ 119,90")],
@@ -515,8 +505,8 @@ Comenta onde você não devia estar agora. A gente começa: no trabalho, rolando
 🛒 Link na bio.
 
 #sextafeira #sexta #mood """ + TAGS),
-# ------------------------------------------------------------------ 23
-dict(dia=23, data="2027-01-09", slug="teu-cu-a-resposta-universal", formato="Carrossel",
+# ------------------------------------------------------------------ 21
+dict(dia=21, data="2027-01-09", slug="teu-cu-a-resposta-universal", formato="Carrossel",
      chip="HUMOR ÁCIDO: A RESPOSTA UNIVERSAL",
      produto="Teu cu (camiseta, oversized, caneca)",
      slides=[D("teu-cu"),
@@ -543,8 +533,8 @@ Marca quem vai responder isso nos comentários. 👇
 🛒 Link na bio.
 
 #teucu #humoracido #resposta #quintasérie #roupadedomingo #camisetaengracada #camisetacomfrase"""),
-# ------------------------------------------------------------------ 24
-dict(dia=24, data="2027-01-10", slug="desenhista-da-bandeira-do-japao", formato="Carrossel",
+# ------------------------------------------------------------------ 22
+dict(dia=22, data="2027-01-10", slug="desenhista-da-bandeira-do-japao", formato="Carrossel",
      chip="DOMINGO, MODO ECONOMIA",
      produto="Desenhista da bandeira do Japão (moletom, camiseta, caneca)",
      slides=[F("moletom-gola-careca-desenhista-da-bandeira-do-japao-m-preta", MGC),
@@ -565,11 +555,14 @@ Marca aquele amigo que ainda não respondeu o grupo desde sexta. 👇
 🛒 Link na bio.
 
 #domingo #preguica #mood """ + TAGS),
-# ------------------------------------------------------------------ 25
-dict(dia=25, data="2027-01-11", slug="se-nao-puder-ajudar-atrapalhe", formato="Foto única",
+# ------------------------------------------------------------------ 23
+dict(dia=23, data="2027-01-11", slug="se-nao-puder-ajudar-atrapalhe", formato="Carrossel",
      chip="SEGUNDA-FEIRA COLABORATIVA",
-     produto="Camiseta Se não puder ajudar, atrapalhe (preta)",
-     slides=[F("camiseta-se-nao-puder-ajudar-atrapalhe-m-preta", CAM)],
+     produto="Se não puder ajudar, atrapalhe (camiseta, caneca)",
+     slides=[F("camiseta-se-nao-puder-ajudar-atrapalhe-m-preta", CAM),
+             A("camisetas-e-oversized", "se-nao-puder-ajudar-atrapalhe", "escura"),
+             F("caneca-se-nao-puder-ajudar-atrapalhe-branca", CAN),
+             CTA("Trabalho em equipe.<br><em>Do seu jeito.</em>", ["camiseta-se-nao-puder-ajudar-atrapalhe-m-branca", "caneca-se-nao-puder-ajudar-atrapalhe-preta"])],
      legenda="""Trabalho em equipe é isso aí. 🤝
 
 Se não puder ajudar, atrapalhe. O importante é participar.
@@ -579,13 +572,15 @@ Perfeita para:
 • Aquele "só uma sugestão" às 18h de sexta
 • Grupo da família organizando o churrasco de domingo
 
+👉 Arrasta: camiseta e caneca, com a arte de perto.
+
 Marca o colega que responde "tô vendo aqui" e some por 3 dias. 👇
 
 🛒 Link na bio.
 
 #segundafeira #trabalho #reuniao """ + TAGS),
-# ------------------------------------------------------------------ 26
-dict(dia=26, data="2027-01-12", slug="aceita-que-doi-menos-casais", formato="Foto única",
+# ------------------------------------------------------------------ 24
+dict(dia=24, data="2027-01-12", slug="aceita-que-doi-menos-casais", formato="Foto única",
      chip="PARA CASAIS (HONESTOS)",
      produto="Caneca Aceita que dói menos (dói igual) (branca)",
      slides=[F("caneca-aceita-que-doi-menos-branca", CAN, "R$ 69,90")],
@@ -603,8 +598,8 @@ Marca o casal em que todo mundo sabe quem sempre ganha a discussão. 👇
 🛒 Link na bio.
 
 #casal #casamento #humordecasal #caneca #canecaengracada """ + TAGS),
-# ------------------------------------------------------------------ 27
-dict(dia=27, data="2027-01-13", slug="comunista-de-iphone", formato="Carrossel",
+# ------------------------------------------------------------------ 25
+dict(dia=25, data="2027-01-13", slug="comunista-de-iphone", formato="Carrossel",
      chip="HUMOR POLÍTICO (SEM PARTIDO, COM DEBOCHE)",
      produto="Comunista de iPhone (camiseta, caneca)",
      slides=[D("comunista-de-iphone"),
@@ -627,8 +622,8 @@ Marca aquele amigo que vai ficar bravo com esse post (pelo iPhone). 👇
 🛒 Link na bio.
 
 #humorpolitico #comunista #iphone #debate """ + TAGS),
-# ------------------------------------------------------------------ 28
-dict(dia=28, data="2027-01-14", slug="criticar-e-facil", formato="Foto única",
+# ------------------------------------------------------------------ 26
+dict(dia=26, data="2027-01-14", slug="criticar-e-facil", formato="Foto única",
      chip="PARA OS CRÍTICOS DE PLANTÃO",
      produto="Caneca Criticar é fácil. Quero ver fazer pior (branca)",
      slides=[F("caneca-criticar-e-facil-branca", CAN)],
@@ -645,8 +640,8 @@ Marca o crítico de plantão do seu grupo. 👇
 🛒 Link na bio.
 
 #critica #trabalho #caneca #canecaengracada """ + TAGS),
-# ------------------------------------------------------------------ 29
-dict(dia=29, data="2027-01-15", slug="as-13-melhores-frases-ja-ditas", formato="Carrossel",
+# ------------------------------------------------------------------ 27
+dict(dia=27, data="2027-01-15", slug="as-13-melhores-frases-ja-ditas", formato="Carrossel",
      chip="CONTÉM IRONIA",
      produto="As 13 melhores frases já ditas (camiseta, moletom gola careca, caneca)",
      slides=[F("camiseta-13-melhores-frases-ja-ditas-m-preta", CAM),
@@ -670,25 +665,75 @@ Comenta qual é a sua favorita. A gente não vai dizer quem falou (você sabe). 
 
 🛒 Link na bio.
 
-#humorpolitico #frases #ironia #politica """ + TAGS),# ------------------------------------------------------------------ 30
-dict(dia=30, data="2027-01-16", slug="em-terra-de-olho-quem-tem-cego", formato="Foto única",
-     chip="DITADO POPULAR (QUASE)",
-     produto="Camiseta Em terra de olho quem tem cego (errei) (preta)",
-     slides=[F("camiseta-em-terra-de-olho-quem-tem-cego-m-preta", CAM)],
-     legenda="""Em terra de olho, quem tem cego... 🤔
+#humorpolitico #frases #ironia #politica """ + TAGS),
+# ------------------------------------------------------------------ 28
+dict(dia=28, data="2027-01-16", slug="em-terra-de-olho-quem-tem-cego", formato="Carrossel",
+     chip="EXAME DE VISTA (E DE DITADO)",
+     produto="Em terra de olho quem tem cego (errei) (camiseta, caneca)",
+     slides=[F("camiseta-em-terra-de-olho-quem-tem-cego-m-preta", CAM),
+             A("camisetas-e-oversized", "em-terra-de-olho-quem-tem-cego", "escura"),
+             F("caneca-em-terra-de-olho-quem-tem-cego-branca", CAN),
+             CTA("Leia a última linha.<br><em>Errei.</em>", ["camiseta-em-terra-de-olho-quem-tem-cego-m-branca", "caneca-em-terra-de-olho-quem-tem-cego-preta"])],
+     legenda="""Cobre um olho e lê em voz alta: 👁️
+
+Em terra de olho, quem tem cego... 🤔
 
 Errei.
 
 Mas segue sendo a frase mais sábia que você vai ler hoje, porque pelo menos ela admite o erro. Diferente do seu ex.
 
-Camiseta pra quem fala com convicção e confere depois.
+👉 Arrasta e faz o exame de perto (slide 2). Se leu até a última linha, está aprovado.
+
+Pra quem fala com convicção e confere depois.
 
 Comenta um ditado que você sempre falou errado. A gente não vai rir. Muito. 👇
 
 🛒 Link na bio.
 
 #ditadopopular #errei #sabado """ + TAGS),
+# ------------------------------------------------------------------ 29
+dict(dia=29, data="2027-01-17", slug="quando-chove-merda-nunca-e-garoa", formato="Carrossel",
+     chip="PREVISÃO DO TEMPO: ÁCIDA",
+     produto="Quando chove merda nunca é garoa (camiseta, caneca)",
+     slides=[F("camiseta-quando-chove-merda-nunca-e-garoa-m-preta", CAM),
+             A("camisetas-e-oversized", "quando-chove-merda-nunca-e-garoa", "escura"),
+             F("caneca-quando-chove-merda-nunca-e-garoa-branca", CAN),
+             CTA("Leva guarda-chuva.<br><em>E a camiseta.</em>", ["camiseta-quando-chove-merda-nunca-e-garoa-m-branca", "caneca-quando-chove-merda-nunca-e-garoa-preta"])],
+     legenda="""Previsão para a semana:
+☀️ Segunda: boleto
+🌧️ Terça: IPVA
+⛈️ Quarta: IPTU
+🌪️ Quinta: a fatura das férias, que você jurou que estava sob controle
 
+Quando chove merda, nunca é garoa. É temporal com granizo e alerta da Defesa Civil.
+
+Pelo menos você enfrenta a tempestade vestido com honestidade. ☔
+
+👉 Arrasta: camiseta e caneca, com a arte de perto.
+
+Marca quem está precisando de um guarda-chuva emocional. 👇
+
+🛒 Link na bio.
+
+#domingo #janeiro #boletos #vidaadulta """ + TAGS),
+# ------------------------------------------------------------------ 30
+dict(dia=30, data="2027-01-18", slug="diferenca-de-copyright-e-feminista", formato="Foto única",
+     chip="HUMOR ÁCIDO (NÍVEL: CANCELAMENTO)",
+     produto="Camiseta Qual a diferença de copyright e uma feminista? (preta)",
+     slides=[F("camiseta-diferenca-de-copyright-e-feminista-m-preta", CAM)],
+     legenda="""Qual a diferença de copyright e uma feminista? ©️
+
+Copyright tem direitos.
+
+Antes de você digitar o textão: sim, é piada. Sim, a gente também tem a camiseta "Lugar de mulher é onde ela quiser". Aqui a gente debocha de todo mundo, sem exceção, porque igualdade é isso.
+
+Pra quem tem humor ácido e coragem de usar no almoço de domingo.
+
+⚠️ Humor ácido. Não recomendado para pessoas sem senso de humor (ou com advogado).
+
+🛒 Link na bio.
+
+#humoracido #piadaacida #copyright #sarcasmo #roupadedomingo #camisetaengracada #camisetacomfrase"""),
 ]
 
 # --------------------------------------------------------------------------- VÍDEOS (anúncio)
@@ -698,9 +743,9 @@ V = lambda img, frase, tag: dict(img=img + ".jpg", frase=frase, tag=tag)
 # Posts avulsos para impulsionar (tráfego pago). Saem em ../anuncios/<pasta>.
 # Gerar: SET=anuncios python3 build_posts.py <products> <print-arts> ..
 ANUNCIOS = [
-dict(pasta="anuncio_2026-12-18_presente-que-da-risada", data="2026-12-18", slug="presente-que-da-risada",
+dict(pasta="anuncio_2026-12-20_roupa-que-fala-por-voce", data="2026-12-20", slug="roupa-que-fala-por-voce",
      formato="Carrossel (anúncio)",
-     chip="PRESENTE QUE DÁ RISADA",
+     chip="VISTA A SUA INDIRETA",
      produto="Mix: camiseta, camiseta feminina, caneca e moletom",
      slides=[CAPA("Roupa que fala<br><em>por você.</em>",
                   ["camiseta-se-nao-puder-ajudar-atrapalhe-m-preta", "camiseta-lugar-de-mulher-e-onde-ela-quiser-f-preta",
@@ -710,7 +755,7 @@ dict(pasta="anuncio_2026-12-18_presente-que-da-risada", data="2026-12-18", slug=
              F("camiseta-lugar-de-mulher-e-onde-ela-quiser-f-preta", CAM) | dict(label="PARA ELA"),
              F("caneca-aceita-que-doi-menos-branca", CAN) | dict(label="PARA QUEM PERDEU A DISCUSSÃO"),
              F("moletom-gola-careca-desenhista-da-bandeira-do-japao-m-preta", MGC) | dict(label="PARA O PREGUIÇOSO OFICIAL"),
-             CTA("Presente que<br><em>dá risada.</em>",
+             CTA("Você não falou nada.<br><em>A camiseta falou.</em>",
                  ["camiseta-se-nao-puder-ajudar-atrapalhe-m-preta", "caneca-aceita-que-doi-menos-branca"],
                  "Camisetas, moletons e canecas com frases. Entrega para todo o Brasil.")],
      legenda="""Tem gente que fala o que pensa. Tem gente que veste. 😏
@@ -722,13 +767,13 @@ Camisetas, moletons e canecas com as frases que todo mundo pensa e ninguém tem 
 ☕ Pra quem perdeu a discussão (aceita que dói menos)
 🛋️ Pro preguiçoso oficial da família
 
-Presente de fim de ano que arranca risada de verdade, e não aquele "ah, obrigado" educado.
+Você fica quieto, a estampa fala e ninguém pode dizer que foi você.
 
 👉 Arrasta pro lado e escolhe a sua.
 🛒 Link na bio: roupadedomingo.com.br
 
-#presentecriativo #presentedenatal #amigosecreto """ + TAGS),
-dict(pasta="anuncio_2026-12-18_13-melhores-frases-ja-ditas", data="2026-12-18", slug="13-melhores-frases-ja-ditas",
+#frases #indireta #sarcasmo """ + TAGS),
+dict(pasta="anuncio_2026-12-20_13-melhores-frases-ja-ditas", data="2026-12-20", slug="13-melhores-frases-ja-ditas",
      formato="Carrossel (anúncio)",
      chip="CONTÉM IRONIA",
      produto="As 13 melhores frases já ditas (camiseta masculina e feminina, moletom, caneca)",
@@ -753,12 +798,12 @@ Ninguém inventou nada aqui: alguém falou, alguém gravou, a gente só juntou t
 ... e mais 11 pérolas pra você ler de perto (slide 2).
 
 📜 Camiseta (masculina e feminina), moletom e caneca
-🎁 Presente certo pro amigo que discute política no grupo da família
+🗳️ Certeira pro amigo que discute política no grupo da família
 
 👉 Arrasta e escolhe a sua favorita.
 🛒 roupadedomingo.com.br
 
-#frases #ironia #humor #presentecriativo """ + TAGS),
+#frases #ironia #humor #politica """ + TAGS),
 ]
 
 VIDEOS = [
@@ -771,15 +816,15 @@ dict(n=1, slug="roupa-que-fala-por-voce", risco=False,
      cta="Escolha a sua<br><em>indireta.</em>",
      texto="Roupa que fala o que você não pode falar em voz alta. 😶 Camisetas, moletons e canecas com humor de péssima qualidade (e algodão de ótima). Escolha a sua indireta no site. 👉",
      titulo="Indiretas que você pode vestir", botao="Comprar agora"),
-dict(n=2, slug="presentes-de-fim-de-ano", risco=False,
-     gancho="Presente que<br><em>não é meia.</em>",
+dict(n=2, slug="uma-frase-para-cada-pessoa", risco=False,
+     gancho="Todo mundo conhece<br><em>alguém assim.</em>",
      cenas=[V("caneca-criticar-e-facil-branca", "Criticar é fácil.<br>Quero ver fazer pior", "Para o chefe"),
             V("oversized-evite-acidentes-faca-de-proposito", "Evite acidentes.<br>Faça de propósito", "Para o caótico"),
             V("caneca-te-ouvi-so-nao-escutei-branca", "Te ouvi.<br>Só não escutei.", "Para o do áudio"),
             V("camiseta-mais-inutil-que-feriado-no-domingo-m-preta", "Mais inútil que<br>feriado no domingo", "Para o cunhado")],
-     cta="Presente que<br><em>dá risada.</em>",
-     texto="Amigo secreto, cunhado, chefe, aquela tia: tem presente engraçado pra todo mundo (menos meia). 🎁 Canecas, camisetas e moletons com frases que fazem rir na hora de abrir.",
-     titulo="Presentes engraçados de fim de ano", botao="Comprar agora"),
+     cta="Já pensou em<br><em>alguém, né?</em>",
+     texto="O chefe, o caótico, o do áudio de 4 minutos, o cunhado: tem uma frase pra cada um. 😏 Canecas, camisetas e oversized com humor de péssima qualidade. Você já pensou em alguém.",
+     titulo="Uma frase pra cada pessoa", botao="Comprar agora"),
 dict(n=3, slug="para-devs", risco=False,
      gancho="Para quem trabalha<br><em>com tecnologia</em><br>(e com desculpas)",
      cenas=[V("camiseta-na-minha-maquina-funciona-m-preta", "Na minha<br>máquina funciona", "Camiseta"),

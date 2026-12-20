@@ -4,7 +4,7 @@ Serve para Reels, Stories e feed (a Meta recorta 4:5 no feed; a parte importante
 Áreas seguras respeitadas: textos e preço longe dos 220 px de cima e dos 380 px de baixo.
 Os vídeos marcados RISCO-DE-REPROVACAO têm palavrão, piada de aparência/doença ou humor político:
 a política de anúncios da Meta pode reprovar ou limitar a entrega. Use como teste, com orçamento baixo.
-Sugestão de público: 18-40 anos, Brasil, interesses em humor, memes, stand-up, presentes e camisetas.
+Sugestão de público: 18-40 anos, Brasil, interesses em humor, memes, stand-up e camisetas.
 Botão: Comprar agora -> https://roupadedomingo.com.br (use UTM, ex.: ?utm_source=meta&utm_medium=paid&utm_campaign=<slug>)
 
 ========================================================================
@@ -20,15 +20,15 @@ Roupa que fala o que você não pode falar em voz alta. 😶 Camisetas, moletons
 
 
 ========================================================================
-VÍDEO 02: video-02_presentes-de-fim-de-ano.mp4  (15.8 s)
+VÍDEO 02: video-02_uma-frase-para-cada-pessoa.mp4  (15.8 s)
 ========================================================================
 Produtos: Para o chefe Criticar é fácil. Quero ver fazer pior | Para o caótico Evite acidentes. Faça de propósito | Para o do áudio Te ouvi. Só não escutei. | Para o cunhado Mais inútil que feriado no domingo
-Título do anúncio: Presentes engraçados de fim de ano
+Título do anúncio: Uma frase pra cada pessoa
 Botão: Comprar agora
-Link: https://roupadedomingo.com.br/?utm_source=meta&utm_medium=paid&utm_campaign=presentes-de-fim-de-ano
+Link: https://roupadedomingo.com.br/?utm_source=meta&utm_medium=paid&utm_campaign=uma-frase-para-cada-pessoa
 
 Texto principal:
-Amigo secreto, cunhado, chefe, aquela tia: tem presente engraçado pra todo mundo (menos meia). 🎁 Canecas, camisetas e moletons com frases que fazem rir na hora de abrir.
+O chefe, o caótico, o do áudio de 4 minutos, o cunhado: tem uma frase pra cada um. 😏 Canecas, camisetas e oversized com humor de péssima qualidade. Você já pensou em alguém.
 
 
 ========================================================================

@@ -40,11 +40,11 @@ CSS = f"""
 @font-face{{font-family:Grotesk;font-weight:400;src:url({ff('space-grotesk-400.ttf')})}}
 @font-face{{font-family:Grotesk;font-weight:500;src:url({ff('space-grotesk-500.ttf')})}}
 @font-face{{font-family:Grotesk;font-weight:700;src:url({ff('space-grotesk-700.ttf')})}}
-:root{{--bg:#0f0f10;--surf:#1e1e22;--line:#2e2e36;--txt:#f4f4f5;--mute:#a1a1aa;--lime:#d7ff3e;--ink:#121212}}
+:root{{--bg:#0f0f10;--surf:#1e1e22;--line:#2e2e36;--txt:#f4f4f5;--mute:#a1a1aa;--lime:#d7ff3e;--orange:#f5a83b;--ink:#121212}}
 *{{box-sizing:border-box;margin:0;padding:0}}
 html,body{{width:{W}px;height:{HH}px;overflow:hidden}}
 body{{font-family:Grotesk,sans-serif;color:var(--txt);position:relative;background:var(--bg)}}
-em{{font-style:normal;color:var(--lime)}}
+em{{font-style:normal;color:var(--orange)}}
 .chip{{position:absolute;left:56px;top:52px;background:var(--lime);color:var(--ink);font:700 22px/1 Grotesk;
   letter-spacing:.08em;padding:13px 20px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 20px rgba(0,0,0,.18);max-width:640px}}
 .logo{{position:absolute;right:56px;top:44px;background:rgba(15,15,16,.92);border-radius:16px;padding:12px 18px;text-align:right;line-height:1}}
@@ -56,7 +56,7 @@ em{{font-style:normal;color:var(--lime)}}
 .tag b{{background:var(--lime);color:var(--ink);font:800 34px/1 Archivo;padding:14px 20px;display:flex;flex-direction:column;justify-content:center}}
 .tag b small{{font:700 12px/1 Grotesk;letter-spacing:.14em;margin-bottom:5px}}
 .url{{position:absolute;right:56px;bottom:62px;font:700 22px/1 Grotesk;color:var(--ink);background:rgba(255,255,255,.9);padding:12px 16px;border-radius:12px}}
-.url em{{color:#5a6b00}}
+.url em{{color:#a84a00}}
 .swipe{{position:absolute;right:56px;top:50%;transform:translateY(-50%);background:rgba(15,15,16,.9);color:var(--lime);
   font:800 40px/1 Archivo;width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center}}
 .card{{background:#fff;border-radius:26px;overflow:hidden}}
@@ -195,7 +195,7 @@ LEGENDA (copiar a partir da linha abaixo):
 def main():
     only = sys.argv[4:]
     with sync_playwright() as pw:
-        br = pw.chromium.launch()
+        br = pw.chromium.launch(channel="chrome")
         pg = br.new_page(viewport={"width": W, "height": HH}, device_scale_factor=1)
         for p in LISTA:
             if only and p["slug"] not in only and str(p.get("dia")) not in only:

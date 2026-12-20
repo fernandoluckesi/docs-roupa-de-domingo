@@ -24,6 +24,7 @@ W, H, FPS = 1080, 1920, 30
 T_HOOK, T_SCENE, T_CTA, T_TR = 1.8, 2.7, 3.2, 0.32
 BG = (15, 15, 16)
 LIME = (215, 255, 62)
+ORANGE = (245, 168, 59)  # a parte engraçada; lima fica para botão, selo e logo
 INK = (18, 18, 18)
 WHITE = (244, 244, 245)
 MUTE = (161, 161, 170)
@@ -44,7 +45,7 @@ def back(t):  # easeOutBack
     return 1 + c3 * (t - 1) ** 3 + c1 * (t - 1) ** 2
 
 
-# ------------------------------------------------------------------ texto com <em> (verde-limão)
+# ------------------------------------------------------------------ texto com <em> (laranja)
 def parse(text):
     lines = []
     em = False
@@ -61,7 +62,7 @@ def parse(text):
     return lines
 
 
-def text_block(text, fname, maxw, size, color=WHITE, accent=LIME, lh=1.04, align="center", maxsize=None):
+def text_block(text, fname, maxw, size, color=WHITE, accent=ORANGE, lh=1.04, align="center", maxsize=None):
     """Renderiza o texto em RGBA, reduzindo a fonte até caber em maxw."""
     lines = parse(text)
     while True:
@@ -334,7 +335,7 @@ def ads_txt(results):
          "Áreas seguras respeitadas: textos e preço longe dos 220 px de cima e dos 380 px de baixo.",
          "Os vídeos marcados RISCO-DE-REPROVACAO têm palavrão, piada de aparência/doença ou humor político:",
          "a política de anúncios da Meta pode reprovar ou limitar a entrega. Use como teste, com orçamento baixo.",
-         "Sugestão de público: 18-40 anos, Brasil, interesses em humor, memes, stand-up, presentes e camisetas.",
+         "Sugestão de público: 18-40 anos, Brasil, interesses em humor, memes, stand-up e camisetas.",
          "Botão: Comprar agora -> https://roupadedomingo.com.br (use UTM, ex.: ?utm_source=meta&utm_medium=paid&utm_campaign=<slug>)", ""]
     sep = "=" * 72
     for v, (name, total) in results:

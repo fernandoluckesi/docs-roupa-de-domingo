@@ -7,5 +7,5 @@ Gerador do roteiro 30 dias (parte 1)
   Variável FOLD aponta para a pasta das camisetas dobradas (padrão: ./dobradas).
 - build_videos.py <products> <saida> [n ...]: gera os vídeos 1080x1920 e textos-dos-anuncios.txt.
 - calendario.py: gera CALENDARIO.txt.
-Requer Python 3 com pillow, numpy e playwright (chromium) e ffmpeg no PATH.
+Requer Python 3 com pillow, numpy e playwright (usa o Google Chrome instalado) e ffmpeg no PATH.
 <products> = frontend-roupa-de-domingo/public/products ; <print-arts> = docs/catalog/print-arts

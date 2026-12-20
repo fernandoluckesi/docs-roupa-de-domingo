@@ -300,7 +300,8 @@ def fabric_nodes(nt, out, extra_print=True):
     # a tinta herda a textura do tecido (DTF/DTG fino), um pouco menos opaca
     tint = nt.nodes.new("ShaderNodeMix")
     tint.data_type = "RGBA"
-    tint.inputs["Factor"].default_value = 0.08 if dark else 0.0
+    # na peça preta a cena é mais clara: sem escurecer a tinta, o vermelho estoura e o laranja vira amarelo
+    tint.inputs["Factor"].default_value = 0.42 if dark else 0.0
     link(nt, it.outputs["Color"], tint.inputs[6])
     tint.inputs[7].default_value = base_rgb
     link(nt, tint.outputs[2], ink.inputs["Base Color"])
