@@ -18,6 +18,7 @@ Toda descoberta vai para `POST /api/easter-eggs/:code/discover` e aparece em
 | 7   | `QUARENTA_E_DOIS`           | quantidade 42 de um item                  | "42 unidades. A resposta para tudo, inclusive para 'quantas camisetas iguais são demais'." | frete grátis                                   |
 | 8   | `QUATRO_ZERO_QUATRO`        | acessar uma rota inexistente              | "Esta página não existe. Igual aos seus planos de domingo à noite."                        | —                                              |
 | 9   | `PRODUTO_SECRETO`           | descobrir 4 easter eggs                   | libera o produto secreto no catálogo                                                       | acesso ao produto `isSecret`                   |
+| 10  | `PAMONHA_MOLE`              | "Sou pamonha mole, quero sair" no aviso   | "Você amarelou no aviso de entrada de uma loja de camiseta..."                             | —                                              |
 
 ### Pegadinha do desconto (só frontend, não conta troféu)
 
@@ -49,8 +50,11 @@ piadas de qualidade duvidosa".
 - "Não sou gato gago pra ficar de "mimimi"": grava `rd:humorWarningAccepted`
   (localStorage, Essencial) e libera o site. O banner de cookies e a pegadinha do
   desconto esperam essa resposta.
-- "Sou pamonha mole, quero sair 😭": leva para `/tchau` (`pages/Goodbye.tsx`,
-  conteúdo provisório). Não grava nada: se a pessoa voltar, vê o aviso de novo.
+- "Sou pamonha mole, quero sair 😭": leva para `/tchau` (`pages/Goodbye.tsx`), com a
+  pamonha covarde (`SoftPamonha.tsx`), o troféu `PAMONHA_MOLE` e o botão para a tela
+  inicial. Não grava a confirmação: se a pessoa voltar, vê o aviso de novo.
+- Quem já aceitou não veria mais o aviso. Por isso, em `/trofeus`, a dica "Já vi, mas
+  não sou pamonha mole." é clicável e reabre o aviso.
 
 ### Backend também tem
 
