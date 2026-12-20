@@ -9,7 +9,7 @@ import html as H
 import os
 import sys
 
-from PIL import Image
+from PIL import Image, ImageOps
 from playwright.sync_api import sync_playwright
 
 from posts30 import ANUNCIOS, POSTS
@@ -69,9 +69,17 @@ LOGO = '<div class="logo"><b>Roupa de Domingo</b><i>estampas sem anestesia</i></
 def crop_photo(img, zoom=None, fy=None):
     """Recorta a foto 2000x2000 em 4:5 com o produto ocupando quase todo o quadro."""
     src = Image.open(os.path.join(PROD, img)).convert("RGB")
-    S = src.width
     kind = img.split("-")[0]
-    dz = {"camiseta": (1.0, .5), "oversized": (1.05, .5), "moletom": (1.0, .5),
+    if kind == "oversized":
+        # Peça inteira, mangas incluídas: completa o fundo branco em cima e embaixo até dar 4:5
+        m = int(src.width * .035)
+        src = src.crop((m, 0, src.width - m, src.height))
+        out = ImageOps.pad(src, (W, HH), Image.LANCZOS, color=src.getpixel((2, 2)), centering=(.5, .5))
+        p = os.path.join(TMP, f"crop_{img.rsplit('.', 1)[0]}.jpg")
+        out.save(p, quality=95)
+        return p
+    S = src.width
+    dz = {"camiseta": (1.0, .5), "moletom": (1.0, .5),
           "caneca": (1.0, .5)}[kind]
     zoom = zoom or dz[0]
     fy = fy if fy is not None else dz[1]
